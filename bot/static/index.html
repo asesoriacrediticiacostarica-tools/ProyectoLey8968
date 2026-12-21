@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bot Especialista en Leyes — Asesoría Crediticia y Financiera Costa Rica. Ley 8968, Código de Comercio art. 468, Voto 2011-011663 (Sala IV), CIC/SUGEF." />
+  <title>Bot Especialista en Leyes — Asesoría Crediticia y Financiera Costa Rica</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">⊕</span>
+        <div>
+          <h1 class="brand-name">Bot Especialista en Leyes</h1>
+          <p class="brand-tag">Asesoría Crediticia y Financiera · Costa Rica</p>
+        </div>
+      </div>
+      <nav class="header-nav" aria-label="Navegación">
+        <a href="#chat">Chat</a>
+        <a href="#forms">Intake</a>
+        <a href="#knowledge">Base de conocimiento</a>
+        <a href="#about">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Ley 8968 · Código de Comercio · Voto Sala IV</span>
+          <h2>¿Le gustaría saber si sus datos personales y su historial crediticio están protegiendo sus derechos?</h2>
+          <p>
+            Soy el asistente legal de Asesoría Crediticia y Financiera Costa Rica. Le ayudo a entender la Ley 8968,
+            el Derecho al Olvido (art. 468 del Código de Comercio), el CIC/SUGEF y Prodhab.
+            No doy asesoría legal formal; le pregunto primero para orientarlo y le canalizo al asesor correcto.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#chat">Hablar con el bot</a>
+            <a class="btn btn-ghost" href="#forms">Solicitar diagnóstico</a>
+          </div>
+          <ul class="hero-points">
+            <li><strong>Autodeterminación informativa</strong> — sus datos, bajo Ley 8968</li>
+            <li><strong>Derecho al Olvido</strong> — art. 468 C. Co. — manchas caducan a los 4 años</li>
+            <li><strong>Prodhab</strong> — su instrumento de defensa ante Prodhab</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <div class="hero-stat">
+            <span class="hero-stat-num">₡10,000</span>
+            <span class="hero-stat-label">Diagnóstico crediticio</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">₡250,000</span>
+            <span class="hero-stat-label">Paquete Integral (limpieza + CPA + acompañamiento)</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">15%</span>
+            <span class="hero-stat-label">Financiamiento opcional del servicio (no de deuda)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="chat">
+      <header class="section-head">
+        <h3>Chat del especialista</h3>
+        <span class="pill">Modo local · sin LLM</span>
+      </header>
+      <div class="chat-card">
+        <div class="chat-log" id="chat-log" aria-live="polite"></div>
+        <form class="chat-form" id="chat-form" novalidate>
+          <input type="text" id="chat-input" name="message" placeholder="Ej. ¿Qué dice la Ley 8968 sobre mis datos crediticios?" autocomplete="off" required />
+          <button class="btn btn-primary" type="submit">Enviar</button>
+        </form>
+        <p class="chat-help">Preguntas rápidas: Ley 8968 · CIC/SUGEF · Derecho al Olvido · Prodhab · usura.</p>
+      </div>
+    </section>
+
+    <section class="section" id="forms">
+      <header class="section-head">
+        <h3>Intake de caso</h3>
+        <p class="section-sub">No solicitamos datos de terceros. El formulario solo usa sus datos para estructurar el caso con el asesor legal.</p>
+      </header>
+      <form class="intake-card" id="intake-form" novalidate>
+        <div class="grid-2">
+          <label class="field">Nombre completo <input type="text" name="full_name" required autocomplete="name" /></label>
+          <label class="field">Cédula <input type="text" name="cedula" required autocomplete="off" /></label>
+          <label class="field">Teléfono / WhatsApp <input type="tel" name="phone" required autocomplete="tel" /></label>
+          <label class="field">Correo (opcional) <input type="email" name="email" autocomplete="email" /></label>
+        </div>
+        <div class="grid-2">
+          <label class="field">Perfil
+            <select name="business_type" required>
+              <option value="">Seleccione…</option>
+              <option value="asalariado">Asalariado</option>
+              <option value="independiente">Independiente</option>
+              <option value="negocio">Negocio</option>
+            </select>
+          </label>
+          <label class="field">Fuente de ingresos principal
+            <select name="income_source" required>
+              <option value="">Seleccione…</option>
+              <option value="colilla_sueldo">Colilla de sueldo</option>
+              <option value="facturacion_servicios">Facturación / servicios</option>
+              <option value="inversion">Inversión / capital</option>
+              <option value="otros">Otros</option>
+            </select>
+          </label>
+        </div>
+        <fieldset class="field-group">
+          <legend>Objetivo principal</legend>
+          <label><input type="radio" name="main_goal" value="limpieza_credito" required /> Limpieza de historial crediticio</label>
+          <label><input type="radio" name="main_goal" value="financiamiento_real" /> Financiamiento real</label>
+          <label><input type="radio" name="main_goal" value="ambos" /> Ambos</label>
+        </fieldset>
+        <label class="field">Notas (opcional)
+          <textarea name="notes" rows="4" placeholder="Contexto del caso… (no adjunte documentos)"></textarea>
+        </label>
+        <div class="intake-actions">
+          <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+          <p class="intake-note">Los datos se almacenan en Supabase solo con fines de gestión interna. No se envían a terceros países ni a otras bases.</p>
+        </div>
+      </form>
+      <div class="intake-result" id="intake-result" hidden></div>
+    </section>
+
+    <section class="section" id="knowledge">
+      <header class="section-head">
+        <h3>Base de conocimiento</h3>
+        <span class="pill">Cita oficial</span>
+      </header>
+      <div class="kb-grid">
+        <article class="kb-card">
+          <h4>Ley 8968</h4>
+          <ul>
+            <li>Art. 5: consentimiento informado (revocable)</li>
+            <li>Art. 6: no conservar &gt; 10 años</li>
+            <li>Art. 7: ARCO (acceso, rectificación, supresión) 5 días hábiles</li>
+            <li>Art. 9: datos crediticios restringidos</li>
+            <li>Art. 14: transferencia con consentimiento expreso</li>
+          </ul>
+        </article>
+        <article class="kb-card">
+          <h4>Código de Comercio</h4>
+          <ul>
+            <li>Art. 468 — Derecho al Olvido (caduca a los 4 años)</li>
+            <li>Voto 2011-011663 (Sala IV) — castigo financiero perpetuo prohibido</li>
+          </ul>
+        </article>
+        <article class="kb-card">
+          <h4>CIC / SUGEF</h4>
+          <ul>
+            <li>Reporte presencial: 8:30–16:30 con cédula (gratis)</li>
+            <li>CIC digital: firma digital (₡35k–54k, ~5%)</li>
+            <li>Correcciones: entidad 10 días hábiles + SUGEF 10 días hábiles</li>
+          </ul>
+        </article>
+        <article class="kb-card">
+          <h4>Prodhab</h4>
+          <ul>
+            <li>Inscripción obligatoria bases ≥ $200/año (art. 21)</li>
+            <li>Denuncia cualquier persona (art. 24)</li>
+            <li>Deber de tratamiento en 1 mes (art. 25)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <header class="section-head">
+        <h3>Sobre</h3>
+      </header>
+      <div class="about-grid">
+        <div class="about-card">
+          <h4>Asesoría Crediticia y Financiera Costa Rica</h4>
+          <ul>
+            <li><strong>Andrey Rojas Matamoros</strong></li>
+            <li>Cédula: 2-0616-0784</li>
+            <li>WhatsApp: +506 6335-9593</li>
+            <li>Correo: consultorcomercialcr@gmail.com</li>
+            <li>Web: sites.google.com/site/asesoriacrediticiacostarica</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h4>Política de privacidad</h4>
+          <p>Esta página no recopila datos personales más allá de lo que el usuario ingrese al formulario. Los datos se usan para estructurar el caso y contactar al asesor legal. No se transfieren a terceros países ni se comparten con fines publicitarios.</p>
+        </div>
+        <div class="about-card">
+          <h4>Disclaimer legal</h4>
+          <p>Soy un bot. La información es informativa, no sustitutiva de asesoría legal formal. El usuario debe consultar a un abogado registrado antes de tomar decisiones jurídicas.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Asesoría Crediticia y Financiera Costa Rica · Proyecto Ley 8968 · bot legal de Andrey Rojas Matamoros</p>
+      <p class="footer-disclaimer">No es asesoría legal formal. No sustituye la firma de un abogado.</p>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

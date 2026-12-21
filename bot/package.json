@@ -1,0 +1,12 @@
+{
+  "name": "herramientas-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot Especialista en Leyes — Asesoría Crediticia y Financiera Costa Rica",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}

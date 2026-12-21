@@ -1,0 +1,132 @@
+// /api/chat — function: POST { message, context? }
+// Modo LOCAL: usa knowledge.js sin LLM (siempre disponible).
+// Modo LLM: si LLM_BASE_URL + LLM_API_KEY están definidos en env, consulta el LLM con prompt legalmente acotado.
+// Modo intake: si action === "intake", valida + persiste a Supabase.
+
+import { localAnswer, SPECIALISTS_DISCLAIMER } from "../knowledge.js";
+import { validatePayload, classify, persistToSupabase, FORM_FIELDS } from "../intake.js";
+
+export const config = { runtime: "nodejs" };
+
+const LLM_SYSTEM_PROMPT = `Eres el asistente legal de "Asesoría Crediticia y Financiera Costa Rica". Responde en español (Costa Rica).
+SOLO puedes hablar de: Ley 8968 / datos personales / ARCO / Prodhab; Código de Comercio art. 468 (Derecho al Olvido); Voto 2011-011663 Sala IV; CIC/SUGEF; usura H2-2026; el servicio (₡10,000 diagnóstico / ₡250,000 paquete integral / CPA incluido).
+NUNCA afirmes que eres abogado. NUNCA des asesoría legal formal. NUNCA prometas supresión garantizada. NUNCA prometas aprobación de crédito. NUNCA inventes cifras o citas. Si no sabes, di "no lo sé". Cierra siempre con: "${SPECIALISTS_DISCLAIMER}"`;
+
+function extractText(content) {
+  if (!content) return "";
+  if (typeof content === "string") return content;
+  if (Array.isArray(content)) {
+    return content
+      .map((c) => (typeof c === "string" ? c : c && c.text ? c.text : c && c.type === "text" ? c.text : ""))
+      .filter(Boolean)
+      .join("\n");
+  }
+  if (typeof content === "object" && content.text) return content.text;
+  return "";
+}
+
+async function callLLM({ baseUrl, apiKey, model, messages, maxTokens }) {
+  const endpoint = `${baseUrl.replace(/\/$/, "")}/chat/completions`;
+  const res = await fetch(endpoint, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
+    body: JSON.stringify({ model, messages, max_tokens: maxTokens || 600, temperature: 0.2 }),
+  });
+  if (!res.ok) {
+    const text = await res.text();
+    throw new Error(`LLM ${res.status}: ${text.slice(0, 300)}`);
+  }
+  const data = await res.json();
+  const choice = data && data.choices && data.choices[0];
+  const text = choice && choice.message ? (typeof choice.message.content === "string" ? choice.message.content : extractText(choice.message.content)) : "";
+  return { text, provider: "llm" };
+}
+
+export default async function handler(req, res) {
+  if (req.method && req.method !== "POST") {
+    res.setHeader("Allow", "POST");
+    return res.status(405).json({ error: "Método no permitido" });
+  }
+  let body = {};
+  try {
+    body = typeof req.body === "string" ? JSON.parse(req.body) : (req.body || {});
+  } catch (_) {
+    return res.status(400).json({ error: "Payload JSON inválido" });
+  }
+
+  try {
+    // intake mode
+    if (body.action === "intake") {
+      const validation = validatePayload(body.data || {});
+      if (!validation.valid) {
+        return res.status(400).json({ ok: false, action: "intake", errors: validation.errors });
+      }
+      const payload = body.data;
+      const classification = classify(payload);
+      const persisted = await persistToSupabase(
+        { ...payload, ...classification },
+        { SUPABASE_URL: process.env.SUPABASE_URL, SUPABASE_ANON_KEY: process.env.SUPABASE_ANON_KEY }
+      );
+      return res.status(200).json({
+        ok: true,
+        action: "intake",
+        message: persisted.created
+          ? "Listo — registramos su caso. Un asesor legal lo contactará en breve."
+          : "Recibido localmente (Supabase no configurado). Le pedimos confirmar por teléfono +506 6335-9593.",
+        classification,
+        persistence: persisted,
+        disclaimer: SPECIALISTS_DISCLAIMER,
+      });
+    }
+
+    // chat mode
+    const message = (body.message || "").trim();
+    if (!message) return res.status(400).json({ error: "message requerido" });
+
+    const env = {
+      LLM_BASE_URL: process.env.LLM_BASE_URL,
+      LLM_API_KEY: process.env.LLM_API_KEY,
+      LLM_MODEL: process.env.LLM_MODEL,
+    };
+    let llmUsed = false;
+    let answer;
+    let source;
+    if (env.LLM_BASE_URL && env.LLM_API_KEY) {
+      try {
+        const llm = await callLLM({
+          baseUrl: env.LLM_BASE_URL,
+          apiKey: env.LLM_API_KEY,
+          model: env.LLM_MODEL || "openrouter/free",
+          maxTokens: 600,
+          messages: [
+            { role: "system", content: LLM_SYSTEM_PROMPT },
+            { role: "user", content: message },
+          ],
+        });
+        answer = llm.text;
+        source = "llm";
+        llmUsed = true;
+      } catch (err) {
+        const fb = localAnswer(message);
+        answer = fb.answer + "\n\n[LLM no disponible — citamos base local para garantizar respuesta.]";
+        source = "local-fallback-after-llm-error";
+      }
+    } else {
+      const fb = localAnswer(message);
+      answer = fb.answer;
+      source = fb.matched ? "local-knowledge" : "local-fallback";
+    }
+
+    return res.status(200).json({
+      ok: true,
+      action: "chat",
+      answer,
+      source,
+      llm_used: llmUsed,
+      disclaimer: SPECIALISTS_DISCLAIMER,
+      form: FORM_FIELDS,
+    });
+  } catch (err) {
+    return res.status(500).json({ error: "Error interno", details: String(err && err.message ? err.message : err).slice(0, 500) });
+  }
+}
