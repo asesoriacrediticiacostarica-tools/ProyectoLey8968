@@ -18,10 +18,11 @@ Si no responden en 5 días hábiles, puedes denunciar (Ley 8968, art. 24) ante P
 4. Si rechazan, denuncia a Prodhab (art. 24).
 
 ## ¿Qué es la "Derecho al Olvido"?
-Art. 468 del Código de Comercio: Toda mancha negativa (deuda impaga, reporte negativo) caduca a los **4 años**. Pasado ese plazo, la información carece de efectos legales — el reporte es ilegal y se puede pedir su supresión.
+El Derecho al Olvido crediticio es un criterio judicial (Sala Constitucional), NO una disposición del Código de Comercio. La regla: toda mancha negativa (deuda impaga, reporte negativo) carece de efectos legales tras **4 años** contados desde la fecha de vencimiento/cancelación/incobrabilidad. La fuente: **Art. 984 Código de Comercio** (prescripción ordinaria 4 años) + **Voto 2005-8895** (Sala IV, 5-jul-2005), ratificado por **Voto 16036-2006, Sentencia 07937 (17-jun-2011)** y **Sentencia 14775 (18-sep-2009)**. No usar la cita común "Art. 468 Código de Comercio" — esa norma corresponde a inscripciones provisionales del Código Civil y NO es la fuente de derecho al olvido.
 
 ## ¿Qué es el Voto 2011-011663?
-Sala IV (Suprema Corte de Justicia), 2011-2013 — base constitucional contra el castigo financiero perpetuo. Decía que no puede condenarse permanentemente a una persona por un hecho económico. Citar como "Voto 2011-011663, Sala IV".
+Atención: **este voto NO es la fuente del derecho al olvido**. Voto 2011-011663 es un dictamen de hábeas corpus (Sala IV, 19-ago-2011). **No citar como fuente del derecho al olvido.**
+La fuente correcta del derecho al olvido crediticio es: **Voto 2005-8895 (5-jul-2005)** + **Voto 16036-2006** + **Sentencia 07937 (17-jun-2011)** + **Sentencia 14775 (18-sep-2009)**, todos basados en el **Art. 984 Código de Comercio** (prescripción ordinaria 4 años).
 
 ## ¿Qué es Prodhab?
 Procuraduría de Protección de Datos y Hábitos (adscrita a MJ y P). Inscrita toda base de datos que distribuya, difunda o comercializa datos (Ley 8968, art. 21). Canon $200/año.

@@ -32,8 +32,9 @@ Proyecto: [Asesoría Crediticia y Financiera Costa Rica](https://sites.google.co
 **Qué hace:** responde preguntas sobre leyes y trámites de Costa Rica, con citas.
 **Cómo funciona:**
 
-1. Carga el conocimiento local embebido (ley 8968, artículo 468 Código de Comercio,
-   Voto 2011-011663, usura, CIC/SUGEF, Prodhab, trámites step-by-step).
+1. Carga el conocimiento local embebido (ley 8968, Art. 984 Código de Comercio —
+   4 años, Voto 2005-8895, CIC/SUGEF, Prodhab, trámites step-by-step, Nexus.PJ) +
+   un módulo RAG (TF-IDF + BM25 sobre laws/*.md).
 2. Llama a un LLM gratuito (OpenRouter / Groq / Nvidia NIM) vía API compatible con OpenAI,
    con un prompt de grounding que obliga a citar fuentes y a no inventar salidas.
 3. Si no hay key configurada, responde desde la base de conocimiento local (modo sin-LLM).
@@ -64,7 +65,8 @@ Proyecto: [Asesoría Crediticia y Financiera Costa Rica](https://sites.google.co
 ## Leyes y fuentes (resumen)
 
 - **Ley N° 8968** (Protección de datos personales): acceso, rectificación, supresión (ARCO), Prodhab (art. 15-34), 5 días hábiles de respuesta, 5-20 salarios base de multas por faltas graves.
-- **Artículo 468 Código de Comercio**: "Derecho al Olvido" — caducidad de manchas negativas a los 4 años.
-- **Voto 2011-011663 (Sala IV)**: base constitucional contra castigo financiero perpetuo.
+- **Art. 984 Código de Comercio**: prescripción ordinaria de 4 años.
+- **Voto 2005-8895 (Sala IV, 5-jul-2005)**: plazo razonable de información crediticia = 4 años. Ratificado por Voto 16036-2006, Sentencia 07937 (17-jun-2011), Sentencia 14775 (18-sep-2009).
+- **Decreto 37554 (Art. 11)**: 10 años máximo de conservación de datos que afecten al titular.
 - **Sistema financiero nacional**: SUGEF (regulación 7-06, Reporte CIC), CIC.
 - **Ley de Cobro Judicial**: levantamiento de embargos y archivo de CJ.

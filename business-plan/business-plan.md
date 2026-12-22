@@ -3,7 +3,7 @@
 **Cliente:** Asesoría Crediticia y Financiera Costa Rica — Andrey Rojas Matamoros · cédula 2-0616-0784 · +506 6335-9593 · consultorcomercialcr@gmail.com · sites.google.com/site/asesoriacrediticiacostarica
 
 ## 1. Oferta dual
-- **A. Remediación crediticia**: Ley 8968 (ARCO), Derecho al Olvido (art. 468 C. Co.), Voto 2011-011663 (Sala IV). Levantamiento de embargos vía Ley de Cobro Judicial. Gestión de cartera compulsiva.
+- **A. Remediación crediticia**: Ley 8968 (ARCO), Derecho al Olvido crediticio (Art. 984 C. Co. + Sala Constitucional Votos 2005-8895 / 16036-2006 / 07937 / 14775). Levantamiento de embargos vía Ley de Cobro Judicial. Gestión de cartera compulsiva.
 - **B. Corretaje/intermediación de crédito**: perfilamiento, expedientes, préstamos personales/consolidación/hipotecas/capital de trabajo con SUGEF y capital privado.
 
 ## 2. Modelo de monetización (Blueprint Operativo)

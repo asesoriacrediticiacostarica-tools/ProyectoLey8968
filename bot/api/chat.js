@@ -5,11 +5,12 @@
 
 import { localAnswer, SPECIALISTS_DISCLAIMER } from "../knowledge.js";
 import { validatePayload, classify, persistToSupabase, FORM_FIELDS } from "../intake.js";
+import { buildContext, searchLaws } from "../rag.js";
 
 export const config = { runtime: "nodejs" };
 
 const LLM_SYSTEM_PROMPT = `Eres el asistente legal de "Asesoría Crediticia y Financiera Costa Rica". Responde en español (Costa Rica).
-SOLO puedes hablar de: Ley 8968 / datos personales / ARCO / Prodhab; Código de Comercio art. 468 (Derecho al Olvido); Voto 2011-011663 Sala IV; CIC/SUGEF; usura H2-2026; el servicio (₡10,000 diagnóstico / ₡250,000 paquete integral / CPA incluido).
+SOLO puedes hablar de: Ley 8968 / datos personales / ARCO / Prodhab; Art. 984 Código de Comercio (4 años, Derecho al Olvido) y Sala Constitucional (Voto 2005-8895, 16036-2006, 07937, 14775); CIC/SUGEF; usura H2-2026; Nexus.PJ y datos abiertos nacionales; el servicio (₡10,000 diagnóstico / ₡250,000 paquete integral / CPA incluido).
 NUNCA afirmes que eres abogado. NUNCA des asesoría legal formal. NUNCA prometas supresión garantizada. NUNCA prometas aprobación de crédito. NUNCA inventes cifras o citas. Si no sabes, di "no lo sé". Cierra siempre con: "${SPECIALISTS_DISCLAIMER}"`;
 
 function extractText(content) {
@@ -83,6 +84,12 @@ export default async function handler(req, res) {
     const message = (body.message || "").trim();
     if (!message) return res.status(400).json({ error: "message requerido" });
 
+    const ragCtx = buildContext(message, { k: 4 });
+    const ragEvidence = ragCtx.hits && ragCtx.hits.length
+      ? "\n\n[RAG relevante]\n" + ragCtx.hits.slice(0, 3).map((h, i) => `  ${i + 1}. ${h.source}: ${h.text.slice(0, 220)}...`).join("\n")
+      : "";
+    const ragContextForPrompt = ragCtx.context;
+
     const env = {
       LLM_BASE_URL: process.env.LLM_BASE_URL,
       LLM_API_KEY: process.env.LLM_API_KEY,
@@ -99,7 +106,7 @@ export default async function handler(req, res) {
           model: env.LLM_MODEL || "openrouter/free",
           maxTokens: 600,
           messages: [
-            { role: "system", content: LLM_SYSTEM_PROMPT },
+            { role: "system", content: LLM_SYSTEM_PROMPT + (ragContextForPrompt ? "\n\nCONTEXTO RECUPERADO (fuentes legales verificadas; no inventes cifras más allá de este contexto):\n" + ragContextForPrompt : "") },
             { role: "user", content: message },
           ],
         });
@@ -113,8 +120,8 @@ export default async function handler(req, res) {
       }
     } else {
       const fb = localAnswer(message);
-      answer = fb.answer;
-      source = fb.matched ? "local-knowledge" : "local-fallback";
+      answer = fb.answer + ragEvidence;
+      source = fb.matched ? "local-knowledge+rag" : "local-fallback+rag";
     }
 
     return res.status(200).json({
