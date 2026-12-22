@@ -93,6 +93,9 @@ export default async function handler(req, res) {
     const specialistGreeting = getGreeting(specialist) || "";
     const specialistPrefix = specialistGreeting ? specialistGreeting + "\n\n" : "";
 
+    const specialistFormatHint = specialist && specialist.responseFormat
+      ? `\n[MODO ESPECIALISTA: ${specialist.slug}] ${specialist.label}\nDEBES estructurar tu respuesta en exactamente 4 bloques numerados: 1) Norma aplicable, 2) Jurisprudencia relevante (cita verificada; si no sabes la jurisprudencia, dilo explícitamente — NUNCA la inventes), 3) Análisis del caso, 4) Pregunta de comprobación para el estudiante — NO inventar votos ni sentencias.`
+      : "";
     const ragCtx = buildContext(message, { k: 4 });
     const ragEvidence = ragCtx.hits && ragCtx.hits.length
       ? "\n\n[RAG relevante]\n" + ragCtx.hits.slice(0, 3).map((h, i) => `  ${i + 1}. ${h.source}: ${h.text.slice(0, 220)}...`).join("\n")
@@ -115,7 +118,7 @@ export default async function handler(req, res) {
           model: env.LLM_MODEL || "openrouter/free",
           maxTokens: 600,
           messages: [
-            { role: "system", content: LLM_SYSTEM_PROMPT + (ragContextForPrompt ? "\n\nCONTEXTO RECUPERADO (fuentes legales verificadas; no inventes cifras más allá de este contexto):\n" + ragContextForPrompt : "") },
+            { role: "system", content: LLM_SYSTEM_PROMPT + (specialistFormatHint || "") + (ragContextForPrompt ? "\n\nCONTEXTO RECUPERADO (fuentes legales verificadas; no inventes cifras más allá de este contexto):\n" + ragContextForPrompt : "") },
             { role: "user", content: message },
           ],
         });

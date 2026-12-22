@@ -68,6 +68,16 @@ export const SPECIALISTS = [
     greeting: "Soy el especialista en Código Penal — usura penal (Art. 243), penas y medidas de protección.",
     disclaimer: SPECIALISTS_DISCLAIMER,
   },
+  {
+    slug: "academia-derecho-cr",
+    label: "Especialista en Derecho Costarricense (academia)",
+    law: "Examen de Incorporación / Grado — Colegio de Abogados",
+    corpusFiles: ["codigo-comercio.md", "codigo-penal.md", "ley-8968.md", "ley-7472.md", "ley-9859.md", "ley-10658.md", "derecho-al-olvido-crediticio.md"],
+    responseFormat: ["Norma aplicable", "Jurisprudencia relevante", "Análisis del caso", "Pregunta de comprobación para el estudiante"],
+    keywords: ["derecho", "derecho costarricense", "abogado", "ley", "legislar", "jurisprudencia", "sala", "constitucion", "sala constitucional", "sala iv", "tribunal", "sentencia", "vota", "voto", "voto 2005", "2005-8895", "16036-2006", "07937", "14775", "jurisprudencia 2005", "examen", "incorporacion", "grader", "colegio de abogados", "abogacia", "derecho civil", "derecho penal", "derecho de trabajo", "derecho procesal", "derecho administrativo", "multidisciplinar", "simulador", "examen de", "aprender", "estudiar", "estudiante", "estudiantes", "guia legal", "casos y", "caso", "practica", "guia de", "capitulo", "analisis"],
+    greeting: "Soy el especialista en Derecho Costarricense — para estudiantes de Derecho que preparan el Examen de Incorporación o el Grado. Te guío con normas, votos y análisis paso a paso. No reemplaza tu apelación formal ni tu abogado.",
+    disclaimer: SPECIALISTS_DISCLAIMER,
+  },
 ];
 
 export function routeSpecialist(query) {
