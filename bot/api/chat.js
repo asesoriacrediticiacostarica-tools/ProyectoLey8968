@@ -4,6 +4,7 @@
 // Modo intake: si action === "intake", valida + persiste a Supabase.
 
 import { localAnswer, SPECIALISTS_DISCLAIMER } from "../knowledge.js";
+import { routeSpecialist, getGreeting } from "../specialists/index.js";
 import { validatePayload, classify, persistToSupabase, FORM_FIELDS } from "../intake.js";
 import { buildContext, searchLaws } from "../rag.js";
 
@@ -84,6 +85,14 @@ export default async function handler(req, res) {
     const message = (body.message || "").trim();
     if (!message) return res.status(400).json({ error: "message requerido" });
 
+    // ── Specialist routing ────────────────────────────────────────────
+    // Si la query rutea a una rama legal específica (>2 palabras clave),
+    // usamos la especialista. El especialista NO reemplaza el RAG ni al LLM;
+    // solo añade: (1) saludo especialista, (2) pistas canónicas de la rama.
+    const specialist = routeSpecialist(message);
+    const specialistGreeting = getGreeting(specialist) || "";
+    const specialistPrefix = specialistGreeting ? specialistGreeting + "\n\n" : "";
+
     const ragCtx = buildContext(message, { k: 4 });
     const ragEvidence = ragCtx.hits && ragCtx.hits.length
       ? "\n\n[RAG relevante]\n" + ragCtx.hits.slice(0, 3).map((h, i) => `  ${i + 1}. ${h.source}: ${h.text.slice(0, 220)}...`).join("\n")
@@ -110,18 +119,18 @@ export default async function handler(req, res) {
             { role: "user", content: message },
           ],
         });
-        answer = llm.text;
-        source = "llm";
+        answer = specialistPrefix + llm.text;
+        source = "specialist+llm";
         llmUsed = true;
       } catch (err) {
         const fb = localAnswer(message);
-        answer = fb.answer + "\n\n[LLM no disponible — citamos base local para garantizar respuesta.]";
-        source = "local-fallback-after-llm-error";
+        answer = specialistPrefix + fb.answer + "\n\n[LLM no disponible — citamos base local para garantizar respuesta.]";
+        source = "specialist+local-fallback-after-llm-error";
       }
     } else {
       const fb = localAnswer(message);
-      answer = fb.answer + ragEvidence;
-      source = fb.matched ? "local-knowledge+rag" : "local-fallback+rag";
+      answer = specialistPrefix + fb.answer + ragEvidence;
+      source = fb.matched ? "specialist+local-knowledge+rag" : "specialist+local-fallback+rag";
     }
 
     return res.status(200).json({
