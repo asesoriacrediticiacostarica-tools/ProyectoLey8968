@@ -74,7 +74,7 @@ export default async function handler(req, res) {
         action: "intake",
         message: persisted.created
           ? "Listo — registramos su caso. Un asesor legal lo contactará en breve."
-          : "Recibido localmente (Supabase no configurado). Le pedimos confirmar por teléfono +506 6335-9593.",
+          : `Recibido localmente (Supabase no configurado — ${persisted.reason || "supabase_error"}${persisted.status ? `, HTTP ${persisted.status}` : ""}). Le pedimos confirmar por teléfono +506 6335-9593.`,
         classification,
         persistence: persisted,
         disclaimer: SPECIALISTS_DISCLAIMER,
