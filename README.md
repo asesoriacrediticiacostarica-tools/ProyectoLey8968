@@ -7,7 +7,7 @@ Proyecto: [Asesoría Crediticia y Financiera Costa Rica](https://sites.google.co
 > Nota de creación: este repositorio vive en la cuenta de GitHub de la asesoría.
 
 > ⚠️ Repo nuevo "herramientas": **no pudo crearse automáticamente** — el PAT de GitHub
-> (`gh`) que autenticamos no tiene permiso `createRepository` (ver `docs/free-apis-inventory.md`
+> (`gh`) que autenticamos no tiene permiso `createRepository` (ver `marketing/free-apis-inventory.md`
 > y issue de acceso). Mientras el PAT no se reconecte con ese permiso, todo el contenido
 > vive en este repositorio. **Acción pendiente: re-autenticar GitHub con `repo` scope y
 > luego ejecutar `gh repo create herramientas --public --source . --push`.**
@@ -16,16 +16,28 @@ Proyecto: [Asesoría Crediticia y Financiera Costa Rica](https://sites.google.co
 
 | Ruta | Contenido |
 | --- | --- |
-| `bot/` | **Bot Especialista en Leyes** — app estática + función de chat con LLM gratuito y formulario de casos (Supabase). Despliegue en Vercel. |
-| `docs/free-apis-inventory.md` | Inventario de APIs y datos abiertos de Costa Rica: LeyReal, SUGEF, CIC, Poder Judicial, SINALEVI, Registro Nacional, CCSS, BCCR, MEIC/IGEFi, Prodhab. |
-| `docs/ley-8968-resumen.md` | Resumen práctico de la Ley N° 8968 (datos personales) — derechos ARCO, Prodhab, sanciones. |
-| `docs/faq-y-tramites.md` | Trámites step-by-step y ejemplos de casos con citas de ley, para que ciudadanos sin abogado puedan defenderse. |
+| `docs/` | **Sitio público (GitHub Pages)** — 8 páginas educativas (index, faq, ley-8968, derecho-al-olvido, diagnostico, paquete-integral, apoya, sobre) + sitemap, robots y og-image.svg. Sirve en `asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/`. |
+| `bot/` | **Bot Especialista en Leyes** — backend (chat + intake + knowledge + RAG + specialists) desplegado en Vercel. |
+| `marketing/free-apis-inventory.md` | Inventario de APIs y datos abiertos de Costa Rica: LeyReal, SUGEF, CIC, Poder Judicial, SINALEVI, Registro Nacional, CCSS, BCCR, MEIC/IGEFi, Prodhab. |
+| `marketing/ley-8968-resumen.md` | Resumen práctico de la Ley N° 8968 (datos personales) — derechos ARCO, Prodhab, sanciones. |
+| `marketing/faq-y-tramites.md` | Trámites step-by-step y ejemplos de casos con citas de ley, para que ciudadanos sin abogado puedan defenderse. |
 | `business-plan/business-plan.md` | Plan de negocio: oferta dual, precios, funnel, KPIs, riesgos y hoja de ruta. |
-| `docs/ley-8968-resumen.md` | Mapa de artículos de la Ley 8968 — lo cita el bot. |
-| `docs/faq-y-tramites.md` | FAQ y pasos step-by-step con citas de ley. |
-| `docs/free-apis-inventory.md` | Inventario completo de APIs gratuitas y semi-profesionales de Costa Rica. |
-| `docs/supabase-migration.sql` | Mirror del migration de Supabase (`case_submissions`, RLS). |
+| `marketing/ley-8968-resumen.md` | Mapa de artículos de la Ley 8968 — lo cita el bot. |
+| `marketing/faq-y-tramites.md` | FAQ y pasos step-by-step con citas de ley. |
+| `marketing/free-apis-inventory.md` | Inventario completo de APIs gratuitas y semi-profesionales de Costa Rica. |
+| `marketing/supabase-migration.sql` | Mirror del migration de Supabase (`case_submissions`, RLS). |
 
+
+## GitHub Pages (sitio público)
+
+El sitio estático vive en `docs/` y se sirve gratis desde **GitHub Pages** (open source, repo único).
+
+- Activación: repositorio → `Settings` → `Pages` → Source = `arena/1dc250ca-proyectoley8968` + carpeta `/docs`.
+- URL pública: `https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/`.
+- SEO: `canonical`, `og:url`, `og:image`, JSON-LD, `sitemap.xml` y `robots.txt` apuntan a esa URL.
+- **Static-only**: el chat del especialista y el intake (`/api/chat`) NO funcionan en GitHub Pages.
+  Siguen operativos en Vercel (`herramientas-bot-alianzasestrategicascr-8052.vercel.app`);
+  la home (`docs/index.html`) linka a la app en vivo como CTA.
 
 ## Bot Especialista en Leyes (bot/)
 
@@ -58,9 +70,9 @@ Proyecto: [Asesoría Crediticia y Financiera Costa Rica](https://sites.google.co
 ## Despliegue
 
 1. `git push origin arena/1dc250ca-proyectoley8968` (branch activa).
-2. Vercel project `herramientas-bot` → root_directory `bot` → GitHub repo `asesoriacrediticiacostarica-tools/ProyectoLey8968`.
+2. Vercel project `herramientas-bot` → backend only (`bot/api/chat.js` + `bot/knowledge.js` + `bot/rag.js` + `bot/intake.js` + `bot/specialists/`). El frontend estático se sirve desde GitHub Pages (`docs/`).
 3. Variables de entorno ya en Vercel (ver encima).
-4. El front sirve en `https://herramientas-bot.vercel.app`.
+4. El backend (chat + intake) sirve en `https://herramientas-bot-alianzasestrategicascr-8052.vercel.app`. El sitio público sirve en GitHub Pages (ver arriba).
 
 ## Leyes y fuentes (resumen)
 
