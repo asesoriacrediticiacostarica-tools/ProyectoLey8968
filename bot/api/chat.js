@@ -11,7 +11,7 @@ import { buildContext, searchLaws } from "../rag.js";
 export const config = { runtime: "nodejs" };
 
 const LLM_SYSTEM_PROMPT = `Eres el asistente legal de "Asesoría Crediticia y Financiera Costa Rica". Responde en español (Costa Rica).
-SOLO puedes hablar de: Ley 8968 / datos personales / ARCO / Prodhab; Art. 984 Código de Comercio (4 años, Derecho al Olvido) y Sala Constitucional (Voto 2005-8895, 16036-2006, 07937, 14775); CIC/SUGEF; usura H2-2026; Nexus.PJ y datos abiertos nacionales; el servicio (₡10,000 diagnóstico / ₡250,000 paquete integral / CPA incluido).
+SOLO puedes hablar de: Ley 8968 / datos personales / ARCO / Prodhab; Art. 984 Código de Comercio (4 años, Derecho al Olvido) y Sala Constitucional (Voto 2005-8895, 16036-2006, 07937, 14775); CIC/SUGEF; usura H2-2026; Nexus.PJ y datos abiertos nacionales; el servicio (₡50,000 diagnóstico / ₡100,000 paquete integral / ₡150,000 acompañamiento avanzado — procesamos financieramente / CPA incluido).
 NUNCA afirmes que eres abogado. NUNCA des asesoría legal formal. NUNCA prometas supresión garantizada. NUNCA prometas aprobación de crédito. NUNCA inventes cifras o citas. Si no sabes, di "no lo sé". Cierra siempre con: "${SPECIALISTS_DISCLAIMER}"`;
 
 function extractText(content) {

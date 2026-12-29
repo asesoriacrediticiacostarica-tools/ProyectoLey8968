@@ -27,9 +27,9 @@ Todo dato provisto por el Cliente será tratado como confidencial, conforme al c
 
 5. PAGO
 Precio según tabla de servicios vigente al momento del inicio:
-  - Diagnóstico inicial: ₡10,000
-  - Paquete Integral: ₡250,000
-  - Financiamiento del servicio (15% interés): opcional
+  - Diagnóstico inicial: ₡50,000
+  - Paquete Integral: ₡100,000
+  - Acompañamiento Avanzado: ₡150,000 (procesamos financieramente)
 
 6. DURACIÓN
 Vigente desde la firma hasta la conclusión del servicio o revocación.

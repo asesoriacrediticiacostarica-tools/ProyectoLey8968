@@ -115,7 +115,7 @@ export const LOCAL_FAQ = [
   {
     keywords: ["diagnostico", "captura", "servicio", "cuanto", "precio", "costo", "paquete", "aviso"],
     answer:
-      "Paquete Integral: ₡250,000. Diagnóstico inicial: ₡10,000. Financiamiento interés 15% (opcional). CPA incluido. Asesoría No cobra comisión de éxito; no préstamos de dinero; contrato escrito firmado por ambas partes.",
+      "Paquete Integral: ₡100,000. Diagnóstico inicial: ₡50,000. Acompañamiento avanzado: ₡150,000 — todos los paquetes de más de ₡100,000 los procesamos financieramente. CPA incluido. Asesoría No cobra comisión de éxito; no préstamos de dinero; contrato escrito firmado por ambas partes.",
   },
   {
     keywords: ["contacto", "telefono", "whatsapp", "correo", "email", "asesoria"],
@@ -135,7 +135,7 @@ export const LOCAL_FAQ = [
   {
     keywords: ["faq", "paso a paso", "como", "tramites", "proceso"],
     answer:
-      "Pasos: (1) Filtro de viabilidad (asalariados con colilla / independientes con facturación). (2) Diagnóstico (₡10,000) — análisis Ley 8968 + Derecho al Olvido. (3) Ejecución (₡250,000) — cartas Ley 8968, CPA, acompañamiento hasta firma.",
+      "Pasos: (1) Filtro de viabilidad (asalariados con colilla / independientes con facturación). (2) Diagnóstico (₡50,000) — análisis Ley 8968 + Derecho al Olvido. (3) Ejecución (₡100,000) — cartas Ley 8968, CPA, acompañamiento hasta firma. (4) Acompañamiento avanzado (₡150,000) — procesamos financieramente.",
   },
 ];
 

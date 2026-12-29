@@ -18,7 +18,7 @@
 - **D2 — Documentary (Derecho al Olvido):** "¿Cuánto dura una mancha en el CIC?"
 - **D3 — Myth-busting:** "El derecho al olvido ≠ usura" / "No solo se borra, hay pasos".
 - **D4 — Case / WhatsApp question:** "¿Cómo se presenta ante SUGEF?"
-- **D5 — Service tease:** "Diagnóstico ₡10,000 — sin compromiso".
+- **D5 — Service tease:** "Diagnóstico ₡50,000 — sin compromiso".
 - **Stacked post every D0 + D5-10%:** "El Conocimiento es Poder."
 
 ## What's EXPLICITLY NOT done yet

@@ -30,17 +30,17 @@ Procuraduría de Protección de Datos y Hábitos (adscrita a MJ y P). Inscrita t
 ## ¿Cuánto cuesta?
 | Servicio | Precio |
 | --- | --- |
-| Diagnóstico Ley 8968 | ₡10,000 |
-| Paquete Integral (limpieza + CPA + acompañamiento) | ₡250,000 |
-| Financiamiento del servicio (interés 15%) | opcional |
+| Diagnóstico Ley 8968 | ₡50,000 |
+| Paquete Integral (limpieza + CPA + acompañamiento) | ₡100,000 |
+| Acompañamiento Avanzado (24 meses) | ₡150,000 |
 | Diagnóstico de ingresos (CPA) | incluido en Paquete Integral |
 
 Política: **no se promete aprobación garantizada**. Solo gestión legal ejecutable bajo ley.
 
 ## Cómo funciona el funnel
 1. **Filtro** (asalariados con colilla, independientes con facturación).
-2. **Diagnóstico** (₡10,000 — reporte Equifax/SUGEF analizado).
-3. **Ejecución** (₡250,000 — cartas de Ley 8968, CPA, acompañamiento, 22 días).
+2. **Diagnóstico** (₡50,000 — reporte Equifax/SUGEF analizado).
+3. **Ejecución** (₡100,000 — cartas de Ley 8968, CPA, acompañamiento, 22 días).
 4. Cada paso está cerrado formalmente por contrato.
 
 ## ¿Y si el cliente regresa y la mancha sigue?
