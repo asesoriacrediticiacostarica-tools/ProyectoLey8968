@@ -13,4 +13,4 @@
 
 **REGLA DE ORO:** NUNCA prometer aprobación garantizada (es ilegal). PROMETER EJECUCIÓN LEGAL Y TÉCNICA GARANTIZADA.
 
-**Contacto:** Andrey Rojas Matamoros — +506 6335-9593 — consultorcomercialcr@gmail.com — asesoriacrediticiacostarica.wordpress.com
+**Contacto:** Andrey Rojas Matamoros — +506 6335-9593 — asesoriacrediticiacr@gmail.com — asesoriacrediticiacostarica.wordpress.com

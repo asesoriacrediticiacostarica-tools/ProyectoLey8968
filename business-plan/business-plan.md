@@ -1,6 +1,6 @@
 # Plan de Negocio — Asesoría Crediticia y Financiera Costa Rica
 
-**Cliente:** Asesoría Crediticia y Financiera Costa Rica — Andrey Rojas Matamoros · cédula 2-0616-0784 · +506 6335-9593 · consultorcomercialcr@gmail.com · sites.google.com/site/asesoriacrediticiacostarica
+**Cliente:** Asesoría Crediticia y Financiera Costa Rica — Andrey Rojas Matamoros · cédula 2-0616-0784 · +506 6335-9593 · asesoriacrediticiacr@gmail.com · sites.google.com/site/asesoriacrediticiacostarica
 
 ## 1. Oferta dual
 - **A. Remediación crediticia**: Ley 8968 (ARCO), Derecho al Olvido crediticio (Art. 984 C. Co. + Sala Constitucional Votos 2005-8895 / 16036-2006 / 07937 / 14775). Levantamiento de embargos vía Ley de Cobro Judicial. Gestión de cartera compulsiva.
@@ -45,7 +45,7 @@
 ## 6. Proyección + inversión mínima + riesgo
 - Inversión inicial mínima: ₡250k (4 contratos del paquete integral, ₡62.5k/mes x 1 mes) — capital de trabajo.
 - **Riesgo legal:** AML/KYC · prohibición de custodio de fondos · bilateralidad de contratos · usura H2-2026 (colones 36.48%, dólares 30.11%) · no recetar soluciones.
-- **Riesgo de marca:** credenciales: own domain + corporate email (consultorcomercialcr@gmail.com conecta a sites no relacionados → credibilidad baja).
+- **Riesgo de marca:** credenciales: own domain + corporate email (asesoriacrediticiacr@gmail.com conecta a sites no relacionados → credibilidad baja).
 - **Riesgo pendiente:** identidad legal (cédula 2-0616-0784) · inscripción Prodhab · verificación identidad del reporte CIC · contenido de pólizas y reportes.
 
 ## 7. Hoja de ruta

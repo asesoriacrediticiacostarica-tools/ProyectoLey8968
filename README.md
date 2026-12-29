@@ -2,7 +2,7 @@
 
 **Inventario de APIs gratuitas de Costa Rica + Bot Especialista en Leyes**
 
-Proyecto: [Asesoría Crediticia y Financiera Costa Rica](https://sites.google.com/site/asesoriacrediticiacostarica) — Andrey Rojas Matamoros · +506 6335-9593 · consultorcomercialcr@gmail.com
+Proyecto: [Asesoría Crediticia y Financiera Costa Rica](https://sites.google.com/site/asesoriacrediticiacostarica) — Andrey Rojas Matamoros · +506 6335-9593 · asesoriacrediticiacr@gmail.com
 
 > Nota de creación: este repositorio vive en la cuenta de GitHub de la asesoría.
 

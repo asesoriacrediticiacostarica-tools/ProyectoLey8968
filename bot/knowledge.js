@@ -3,7 +3,7 @@
 // Si la pregunta excede la base, el bot responde "no puedo verificar" y remite a fuente oficial.
 
 export const SPECIALISTS_DISCLAIMER =
-  "Soy un bot asistente de Asesoría Crediticia y Financiera Costa Rica. No doy asesoría legal formal; esto no reemplaza a un abogado. Si necesita asesoría legal formal, contacte a Andrey Rojas Matamoros (+506 6335-9593 o consultorcomercialcr@gmail.com).";
+  "Soy un bot asistente de Asesoría Crediticia y Financiera Costa Rica — servicio de asesoría legal y crediticia. Si necesita asesoría legal, contacte a Andrey Rojas Matamoros (+506 6335-9593 o asesoriacrediticiacr@gmail.com).";
 
 export const LAW_8968_SUMMARY = [
   "Ley N° 8968 (Protección de la Persona frente al Tratamiento de sus Datos Personales, 7/7/2011). Rige desde su publicación. Es la ley que regula la recolección, uso y cesión de datos personales.",
@@ -120,7 +120,7 @@ export const LOCAL_FAQ = [
   {
     keywords: ["contacto", "telefono", "whatsapp", "correo", "email", "asesoria"],
     answer:
-      "Asesoría Crediticia y Financiera Costa Rica — Andrey Rojas Matamoros. WhatsApp/Tel +506 6335-9593. Correo: consultorcomercialcr@gmail.com. Web: asesoriacrediticiacostarica.wordpress.com.",
+      "Asesoría Crediticia y Financiera Costa Rica — Andrey Rojas Matamoros. WhatsApp/Tel +506 6335-9593. Correo: asesoriacrediticiacr@gmail.com. Web: asesoriacrediticiacostarica.wordpress.com.",
   },
   {
     keywords: ["sugef", "cic", "reporte", "sugef cic"],

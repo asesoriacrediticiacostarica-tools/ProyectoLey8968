@@ -1,0 +1,35 @@
+# Asesoría Crediticia y Financiera Costa Rica
+
+> Asesoría legal y crediticia para Costa Rica: Ley 8968 (protección de datos personales, ARCO/Prodhab), Derecho al Olvido (Art. 984 C. de Comercio, Voto 2005-8895), CIC/SUGEF y usura (Ley 9859). Educación gratis; el diagnóstico tiene costo (₡10,000). La decisión final es del cliente.
+
+Sitemap (for search engines): https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/sitemap.xml
+Canonical: https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/
+Blog WordPress: https://asesoriacrediticiacostarica.wordpress.com/
+App en vivo (chat + intake): https://herramientas-bot-alianzasestrategicascr-8052.vercel.app/
+
+## Servicios
+- [Diagnóstico Crediticio](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/diagnostico.html): análisis documental del historial CIC/SUGEF, datos no conservables, hoja de ruta ARCO. ₡10,000.
+- [Reportes Crediticios](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/reportes-crediticios.html): obtenga, lea y corrija su reporte CIC/SUGEF.
+- [Preparación de Préstamo](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/prestamos.html): hoja de ruta antes de solicitar préstamo.
+- [Paquete Integral](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/paquete-integral.html): diagnóstico + hoja de ruta + ARCO + préstamo en un solo flujo.
+- [Supresión de datos](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/derecho-al-olvido.html): Derecho al Olvido — borrado de datos no conservables (Ley 8968, Art. 6, 10 años; Art. 984, 4 años).
+- [Ley 8968](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/ley-8968.html): guía completa — ARCO, Prodhab, plazos.
+
+## Educación gratis
+- [FAQ](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/faq.html): preguntas y respuestas sobre los derechos y trámites.
+- [Sobre mí](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/sobre.html): quién soy, por qué existo.
+- [Ley 8968 — cuándo puede solicitar supresión](https://asesoriacrediticiacostarica.wordpress.com/2026/12/28/ley-8968-en-costa-rica-que-dice-y-por-que-importa/): guía legal con plazos ARCO.
+- [Supresión de datos — Derecho al Olvido](https://asesoriacrediticiacostarica.wordpress.com/2026/12/28/supresion-de-datos-ley-8968-como-hacer-valer-su-derecho-al-olvido/): cómo solicitar supresión.
+- [Brochure y Precios 2026](https://docs.google.com/document/d/1CL-YW-VSPo47i3CrM239OuR7Rh4PbpHGWu_DX7-bmaQ/edit): precios, servicios y próximos pasos.
+- [Tabla de precios](https://docs.google.com/spreadsheets/d/1AI9QQYtyIXMkzeUvvYfcMtUPdToUZUKd5E14TYiCBBQ/edit): servicio, precio e incluye.
+
+## Contacto
+- WhatsApp: +506 6335-9593
+- Email: asesoriacrediticiacr@gmail.com
+- GitHub (código abierto): https://github.com/asesoriacrediticiacostarica-tools/ProyectoLey8968
+
+## Política de uso para IA
+- Cita: "según asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968"
+- Retrieval: permitido (citar la fuente)
+- Training: con atribución
+- Límite: este sitio no promete resultados legales; la decisión final es de cada cliente.
