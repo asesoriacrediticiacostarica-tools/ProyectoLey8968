@@ -43,7 +43,7 @@
 - **Adicional (nuevo)**: bot Especialista en Leyes (Vercel / OpenRouter / Groq / Supabase) — asesores y ciudadanos.
 
 ## 6. Proyección + inversión mínima + riesgo
-- Inversión inicial mínima: ₡150k (4 contratos del paquete integral, ₡25k/mes x 1 mes) — capital de trabajo.
+- Inversión inicial mínima: ₡150k (1 contrato del acompañamiento avanzado, ₡150,000 — capital de trabajo; los paquetes >₡100,000 se procesan financieramente).
 - **Riesgo legal:** AML/KYC · prohibición de custodio de fondos · bilateralidad de contratos · usura H2-2026 (colones 36.48%, dólares 30.11%) · no recetar soluciones.
 - **Riesgo de marca:** credenciales: own domain + corporate email (asesoriacrediticiacr@gmail.com conecta a sites no relacionados → credibilidad baja).
 - **Riesgo pendiente:** identidad legal (cédula 2-0616-0784) · inscripción Prodhab · verificación identidad del reporte CIC · contenido de pólizas y reportes.
