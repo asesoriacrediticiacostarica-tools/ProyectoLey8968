@@ -14,6 +14,7 @@ App en vivo (chat + intake): https://herramientas-bot-alianzasestrategicascr-805
 - [Paquete Integral](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/paquete-integral.html): diagnóstico + hoja de ruta + ARCO + préstamo en un solo flujo.
 - [Supresión de datos](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/derecho-al-olvido.html): Derecho al Olvido — borrado de datos no conservables (Ley 8968, Art. 6, 10 años; Art. 984, 4 años).
 - [Ley 8968](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/ley-8968.html): guía completa — ARCO, Prodhab, plazos.
+- [Curiosidades](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/curiosidades.html): lo que nadie te contó — 4 años, 10 años, 5 días, Prodhab, CIC y la tasa legal.
 
 ## Educación gratis
 - [FAQ](https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/faq.html): preguntas y respuestas sobre los derechos y trámites.
