@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reporte forense digital — Evidencia de tu registro online | Costa Rica</title>
+  <meta name="description" content="Reporte forense digital para Costa Rica: arma tu evidencia de qué publican de ti, adjuntos al expediente legal. Gratis, imprimible (HTML → PDF), por el mismo precio que los otros servicios." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/reporte-forense.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Reporte forense digital — Costa Rica" />
+  <meta property="og:description" content="Evidencia imprimible de los datos públicos que existen de ti — para tu expediente legal. Gratis, imprimible, sin registro." />
+  <meta property="og:url" content="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/reporte-forense.html" />
+  <meta name="theme-color" content="#0b2a4a" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:image" content="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Reporte forense digital — Costa Rica" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/" },
+      { "@type": "ListItem", "position": 2, "name": "Reporte forense", "item": "https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/reporte-forense.html" }]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">⊕</span>
+        <span>
+          <span class="brand-name">Asesoría Crediticia y Financiera</span>
+          <span class="brand-tag">Costa Rica · Reporte forense</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="./">Inicio</a>
+        <a href="herramientas.html">Herramientas</a>
+        <a href="reporte-forense.html" class="active">Reporte</a>
+        <a href="faq.html">FAQ</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <a href="./">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Reporte forense digital</span>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-light">
+          <span class="eyebrow"><span class="dot"></span>Reporte forense digital · gratis</span>
+          <h1>Reporte forense digital</h1>
+          <p class="lede">
+            Un documento imprimible con la evidencia de los datos que aparecen de ti online — <strong>national e internacional</strong> —
+            armado para tu expediente legal. Sin registro, sin seguimiento. <strong>Mismo precio que los servicios de asesoría (incluido).</strong>
+          </p>
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-primary print-btn" id="print-btn">🖨️ Imprimir / Guardar como PDF</button>
+            <a class="btn btn-ghost" href="herramientas.html">← Volver a herramientas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="report-01">
+      <header class="section-head">
+        <div>
+          <h2><span class="rn">01</span> Identificación del cliente</h2>
+          <p class="section-sub">Lo que acompaña el reporte como constancia. Solo se usa en tu navegador — nunca se envía.</p>
+        </div>
+      </header>
+      <div class="forensic-form">
+        <div class="ff-grid">
+          <div class="tool-field">
+            <label for="f-nombre">Nombre completo</label>
+            <input type="text" id="f-nombre" placeholder="Ej. Juan Pérez Méndez" autocomplete="off" />
+          </div>
+          <div class="tool-field">
+            <label for="f-cedula">Cédula</label>
+            <input type="text" id="f-cedula" placeholder="123456789" inputmode="numeric" maxlength="12" autocomplete="off" />
+          </div>
+          <div class="tool-field">
+            <label for="f-dir">Dirección fiscal / reporte</label>
+            <input type="text" id="f-dir" placeholder="San José, Avenida…" autocomplete="off" />
+          </div>
+          <div class="tool-field">
+            <label for="f-fecha">Fecha</label>
+            <input type="date" id="f-fecha" />
+          </div>
+        </div>
+        <div class="ff-meta">
+          <span class="pill">🔖 <span id="report-state">Sin datos aún</span></span>
+          <button type="button" class="tool-btn" id="report-save" style="padding:10px 16px">Guardar evidencia del auditor</button>
+        </div>
+        <p class="tool-note">
+          Si corriste el <a href="herramientas.html#auditor" style="color:var(--teal);font-weight:700">Auditor de tu propio registro</a> antes, pulsa
+          <strong>"Guardar evidencia del auditor"</strong> y la evidencia aparecerá en la sección 02.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="report-02">
+      <header class="section-head">
+        <div>
+          <h2><span class="rn">02</span> Fuentes públicas encontradas</h2>
+          <p class="section-sub">Lo que la API mostraba de tu registro (Hacienda/TSE). Solo resultado — dese eliminar/rectificar.</p>
+        </div>
+        <span class="pill pill-green" id="report-02-badge">Awaiting evidence</span>
+      </header>
+      <div id="report-02-body" class="forensic-evidence">
+        <p class="forensic-empty">Aún no hay evidencia. Corre el auditor en <a href="herramientas.html">Herramientas</a> y regresa.</p>
+      </div>
+    </section>
+
+    <section class="section" id="report-03">
+      <header class="section-head">
+        <div>
+          <h2><span class="rn">03</span> Chequeos de evidencia</h2>
+          <p class="section-sub">Marca cada chequeo — la fecha de verificación que escribas quedará en el reporte.</p>
+        </div>
+      </header>
+      <form id="evidences-form" onsubmit="return false">
+        <div class="evidence-grid">
+          <div class="evidence-row">
+            <input type="checkbox" id="e-tse" />
+            <label for="e-tse">Padrón electoral — TSE (cédula y domicilio electoral)</label>
+            <input type="date" id="e-tse-date" class="evidence-date" />
+          </div>
+          <div class="evidence-row">
+            <input type="checkbox" id="e-cic" />
+            <label for="e-cic">Reporte CIC/SUGEF — historial crediticio completo</label>
+            <input type="date" id="e-cic-date" class="evidence-date" />
+          </div>
+          <div class="evidence-row">
+            <input type="checkbox" id="e-google" />
+            <label for="e-google">Búsqueda Google de tu nombre y/o cédula (evidencia de presencia online)</label>
+            <input type="date" id="e-google-date" class="evidence-date" />
+          </div>
+          <div class="evidence-row">
+            <input type="checkbox" id="e-news" />
+            <label for="e-news">Noticias / prensa: ¿apareces en medios?</label>
+            <input type="date" id="e-news-date" class="evidence-date" />
+          </div>
+          <div class="evidence-row">
+            <input type="checkbox" id="e-social" />
+            <label for="e-social">Perfiles sociales y redes públicas</label>
+            <input type="date" id="e-social-date" class="evidence-date" />
+          </div>
+          <div class="evidence-row">
+            <input type="checkbox" id="e-history" />
+            <label for="e-history">Wayback Machine — capturas de tus páginas antiguas</label>
+            <input type="date" id="e-history-date" class="evidence-date" />
+          </div>
+        </div>
+        <p class="tool-note">Cada chequeo queda con su fecha. No exijas que lo que no puedas confirmar quede "completo" — reporta solo evidencia verificada.</p>
+      </form>
+    </section>
+
+    <section class="section" id="report-04">
+      <header class="section-head">
+        <div>
+          <h2><span class="rn">04</span> Framework — Ley 8968 / Derecho al Olvido</h2>
+          <p class="section-sub">Marco legal que el reporte documenta. Úsalo como referencia en la presentación a Prodhab.</p>
+        </div>
+      </header>
+      <div class="kb-grid">
+        <article class="kb-card"><h3>Art. 5 — Consentimiento</h3><p>Datos recolectados sin consentimiento expreso → borrar.</p></article>
+        <article class="kb-card"><h3>Art. 6 — Conservación</h3><p>Máximo 10 años. Datos con más de 10 años → desasociar.</p></article>
+        <article class="kb-card"><h3>Art. 7 — ARCO</h3><p>Acceso, rectificación, supresión. Respuesta en 5 días hábiles.</p></article>
+        <article class="kb-card"><h3>Art. 984 C. Com. — Derecho al Olvido</h3><p>Manchas crediticias caducan a los 4 años (Voto 2005-8895, Voto 16036-2006).</p></article>
+        <article class="kb-card"><h3>Art. 24 — Denuncia</h3><p>Cualquier persona con interés legítimo puede denunciar. Entidad responde en 3 días hábiles, acto final ≤ 1 mes.</p></article>
+        <article class="kb-card"><h3>Art. 26 — Efectos</h3><p>Si es falsa/incompleta/inexacta: inmediata supresión o rectificación.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="report-05">
+      <header class="section-head">
+        <div>
+          <h2><span class="rn">05</span> Recomendaciones / siguientes pasos</h2>
+          <p class="section-sub">Lo que recomiendo según lo que aparece en la evidencia — trámites reales, no promesas.</p>
+        </div>
+      </header>
+      <div class="forensic-recs">
+        <div class="rec"><strong>1.</strong> Solicita acceso a tus datos (ARCO) — formulario digital.</div>
+        <div class="rec"><strong>2.</strong> Solicita rectificación — datos inexactos o caducos (4 años).</div>
+        <div class="rec"><strong>3.</strong> Solicita supresión — lo no conservable (&gt;10 años sin justificación).</div>
+        <div class="rec"><strong>4.</strong> Si no responden en 5 días hábiles → denuncia ante Prodhab (Art. 24).</div>
+        <div class="rec"><strong>5.</strong> Si hay noticias inexactas → denuncia con prueba (Art. 26).</div>
+      </div>
+    </section>
+
+    <section class="section" id="report-06">
+      <header class="section-head">
+        <div>
+          <h2><span class="rn">06</span> Firmas y constancia</h2>
+        </div>
+      </header>
+      <div class="forensic-signatures">
+        <div class="sign-box">
+          <span class="sign-label">Cliente / titular de los datos</span>
+          <span class="sign-line"></span>
+          <span class="sign-meta"><span class="sign-name" id="sign-client"></span> · <span class="sign-id" id="sign-id"></span></span>
+        </div>
+        <div class="sign-box">
+          <span class="sign-label">Asesoría Crediticia y Financiera Costa Rica</span>
+          <span class="sign-line"></span>
+          <span class="sign-meta">Andrey Rojas Matamoros · 2-0616-0784</span>
+        </div>
+      </div>
+      <p class="tool-note" style="text-align:center">
+        Este documento no constituye asesoría legal definitiva ni promesa de supresión de datos que la ley no ampara.
+        La decisión final es del cliente — la asesoría orienta, no decide.
+      </p>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-h">
+      <h2 id="cta-h">¿Listo para imprimir tu reporte?</h2>
+      <p>La evidencia que llevas es tuya. Imprima este documento y anegolo a tu expediente legal.</p>
+      <div class="hero-ctas">
+        <button type="button" class="btn btn-wa print-btn" id="print-btn-2">🖨️ Imprimir / Guardar como PDF</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <a href="./">Inicio</a>
+        <a href="herramientas.html">Herramientas</a>
+        <a href="formularios-prodhab.html">Formularios Prodhab</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <p>© 2026 Asesoría Crediticia y Financiera Costa Rica · Bot legal de Andrey Rojas Matamoros</p>
+      <p class="footer-disclaimer">Asesoría legal y crediticia. La decisión final es del cliente.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var fNombre = document.getElementById("f-nombre");
+      var fCedula = document.getElementById("f-cedula");
+      var fDir = document.getElementById("f-dir");
+      var fFecha = document.getElementById("f-fecha");
+      var reportState = document.getElementById("report-state");
+      var signClient = document.getElementById("sign-client");
+      var signId = document.getElementById("sign-id");
+
+      function syncIdentity() {
+        var ok = fNombre.value.trim().length >= 3;
+        reportState.textContent = ok ? "¡Identificado!" : "Sin datos aún";
+        signClient.textContent = fNombre.value.trim() || "";
+        signId.textContent = fCedula.value.trim() || "";
+      }
+      [fNombre, fCedula, fDir, fFecha].forEach(function (el) { el.addEventListener("input", syncIdentity); el.addEventListener("change", syncIdentity); });
+      syncIdentity();
+
+      // Print button
+      var printBtns = document.querySelectorAll(".print-btn");
+      printBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () { window.print(); });
+      });
+
+      // Evidence loader (read from sessionStorage)
+      var saveBtn = document.getElementById("report-save");
+      var body = document.getElementById("report-02-body");
+      var badge = document.getElementById("report-02-badge");
+
+      function renderEvidence(data) {
+        if (!data || !data.cedula) {
+          body.innerHTML = '<p class="forensic-empty">Aún no hay evidencia. Corre el auditor en <a href="herramientas.html">Herramientas</a> y regresa.</p>';
+          badge.textContent = "Awaiting evidence";
+          badge.className = "pill";
+          return;
+        }
+        var lines = [];
+        lines.push("<div class=\"ev-row\"><strong>Cédula consultada:</strong> " + esc(data.cedula) + "</div>");
+        if (data.database_date) lines.push("<div class=\"ev-row\"><strong>Base utilizada (Hacienda/TSE):</strong> " + esc(data.database_date) + "</div>");
+        if (data.resultcount !== undefined) lines.push("<div class=\"ev-row\"><strong>Registros encontrados:</strong> " + esc(String(data.resultcount)) + "</div>");
+        if (data.timestamp) lines.push("<div class=\"ev-row\"><strong>Fecha de la consulta:</strong> " + esc(new Date(data.timestamp).toLocaleString("es-CR")) + "</div>");
+        body.innerHTML = lines.join("") +
+          '<p class="ev-note">Adjunta esta evidencia al expediente. La captura de pantalla de la consulta gometa forma parte del material.</p>';
+        badge.textContent = "Evidencia lista";
+        badge.className = "pill pill-green";
+      }
+
+      function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+
+      function readFromStorage() {
+        try {
+          var raw = sessionStorage.getItem("forensic-audit");
+          if (!raw) return null;
+          return JSON.parse(raw);
+        } catch (e) { return null; }
+      }
+
+      saveBtn.addEventListener("click", function () {
+        var data = readFromStorage();
+        if (data && fCedula.value && fCedula.value.trim() && data.cedula !== fCedula.value.trim()) {
+          // if client changed cédula, warn
+          alert("La cédula del auditor (" + data.cedula + ") no coincide con la cédula del reporte (" + fCedula.value.trim() + "). Revisa que coincidan.");
+        }
+        renderEvidence(data);
+      });
+
+      // Auto-load on page view
+      renderEvidence(readFromStorage());
+    })();
+  </script>
+</body>
+</html>

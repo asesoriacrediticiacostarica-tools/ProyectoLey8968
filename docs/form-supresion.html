@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario de rectificación y/o supresión — Prodhab | Costa Rica</title>
+  <meta name="description" content="Versión imprimible (HTML → PDF) del formulario de rectificación y/o supresión de Prodhab — Art. 7 y Art. 26 Ley 8968. Gratis, sin registro." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/form-supresion.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Formulario de rectificación y/o supresión — Prodhab" />
+  <meta property="og:description" content="Versión imprimible del formulario de rectificación y/o supresión. Igual precio — free." />
+  <meta property="og:url" content="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/form-supresion.html" />
+  <meta name="theme-color" content="#0b2a4a" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:image" content="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/og-image.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">⊕</span>
+        <span>
+          <span class="brand-name">Asesoría Crediticia y Financiera</span>
+          <span class="brand-tag">Costa Rica · Prodhab</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="./">Inicio</a>
+        <a href="herramientas.html">Herramientas</a>
+        <a href="formularios-prodhab.html">Formularios</a>
+        <a href="faq.html">FAQ</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <a href="./">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a href="formularios-prodhab.html">Formularios Prodhab</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Rectificación y/o supresión</span>
+    </nav>
+
+    <div class="print-actionbar">
+      <button type="button" class="btn btn-primary print-btn" onclick="window.print()">🖨️ Imprimir / Guardar como PDF</button>
+      <a class="btn btn-ghost" href="formularios-prodhab.html">← Todos los formularios</a>
+    </div>
+
+    <form class="print-page" id="form-supresion" onsubmit="return false">
+      <div class="print-header-row">
+        <div class="print-org-logo">Prodhab<small>Protección de Datos y Derechos Fundamentales</small></div>
+        <div class="print-meta-right" style="text-align:right;font-size:0.78rem;color:#556784;">
+          <div style="font-family:Georgia,serif;font-weight:800;color:#0b2a4a;font-size:1.05rem;">Formulario 02</div>
+          <span>Rectificación y/o supresión</span>
+        </div>
+      </div>
+
+      <h1 class="print-form-title">Rectificación y/o supresión de datos</h1>
+      <p class="print-form-sub">Art. 7 y Art. 26 Ley 8968 · Rectificación y supresión · Solicitante: el titular de los datos</p>
+
+      <div class="form-meta">
+        <div class="m-row"><span>Nombre completo</span><input type="text" name="titular-nombre" placeholder="Ej. Juan Pérez Méndez" autocomplete="off" /></div>
+        <div class="m-row"><span>Cédula</span><input type="text" name="titular-cedula" inputmode="numeric" placeholder="Ej. 12345678" maxlength="12" autocomplete="off" /></div>
+        <div class="m-row"><span>Dirección</span><input type="text" name="titular-dir" placeholder="San José, Avenida…" autocomplete="off" /></div>
+        <div class="m-row"><span>Correo electrónico</span><input type="email" name="titular-email" placeholder="correo@ejemplo.com" autocomplete="off" /></div>
+      </div>
+
+      <h2 class="print-section-h">1. Entidad a la que se dirige la solicitud</h2>
+      <div class="print-field">
+        <label for="ent-nombre">Nombre de la entidad / institución</label>
+        <input type="text" id="ent-nombre" name="entidad-nombre" placeholder="Ej. Banco Nacional de Costa Rica" />
+      </div>
+      <div class="print-field">
+        <label for="ent-dir">Dirección / oficina</label>
+        <input type="text" id="ent-dir" name="entidad-dir" placeholder="Dirección donde debe presentarse" />
+      </div>
+
+      <h2 class="print-section-h">2. Datos a rectificar o suprimir</h2>
+      <div class="print-field">
+        <label for="datos-desc">Descripción exacta de los datos que solicita rectificar o suprimir</label>
+        <textarea id="datos-desc" name="datos-desc" placeholder="Ej. mi historial crediticio incorrecto, un dato caduco (&gt; 4 años), un dato recolectado sin mi consentimiento…"></textarea>
+        <div class="hint">Sé específico — adjunta copia del dato que solicita rectificar/suprimir.</div>
+      </div>
+
+      <h2 class="print-section-h">3. Motivo</h2>
+      <div class="print-field">
+        <label for="motivo">Motivo de la solicitud</label>
+        <textarea id="motivo" name="motivo" placeholder="Ej. eliminar/rectificar mi historial caduco o inexacto que aún aparece en su base…"></textarea>
+      </div>
+
+      <h2 class="print-section-h">4. Consentimientos y firmas</h2>
+      <div class="print-check">
+        <input type="checkbox" id="chk-consentimiento" />
+        <label for="chk-consentimiento">Confirmo que esta solicitud es mía — son mis datos personales y los solicito de conformidad con los Art. 5, 7 y 26 de la Ley 8968.</label>
+      </div>
+      <div class="print-check">
+        <input type="checkbox" id="chk-self" />
+        <label for="chk-self">Confirmo que esta es mi propia solicitud — los datos serán usados exclusivamente para mí.</label>
+      </div>
+
+      <div class="print-signature-grid">
+        <div class="print-sign">
+          <div class="sign-label">Solicitante (titular)</div>
+          <div class="sign-line"></div>
+          <div class="sign-meta">Nombre y cédula — fecha</div>
+        </div>
+        <div class="print-sign">
+          <div class="sign-label">Entidad / Prodhab</div>
+          <div class="sign-line"></div>
+          <div class="sign-meta">Recibido — fecha</div>
+        </div>
+      </div>
+
+      <div class="print-force-section">
+        <h3>Lo que la ley establece (referencia)</h3>
+        <ul>
+          <li><strong>Art. 5</strong> — Consentimiento expreso: los datos recolectados sin consentimiento expreso deben eliminarse.</li>
+          <li><strong>Art. 6</strong> — Ninguna entidad puede conservar tus datos personales por más de 10 años sin justificación.</li>
+          <li><strong>Art. 26</strong> — Si los datos son falsos, incompletos o inexactos, la entidad debe rectificar o suprimirlos inmediatamente.</li>
+        </ul>
+      </div>
+
+      <p class="print-page-footnote">
+        Versión imprimible modeled on the Prodhab "Formulario de rectificación y/o supresión". Es una versión <strong>HTML/PDF</strong> para impresión — verifica contra el documento oficial (.docx) en <a href="https://www.prodhab.go.cr/tramites%20y%20servicios/inscripcionbd/proteccionderechos/FormularioSupresion.docx" target="_blank" rel="noopener nofollow">prodhab.go.cr</a> antes de presentar. La asesoría no es legal — consulta un profesional si tu caso es complejo.
+      </p>
+    </form>
+
+    <p class="tool-note" style="margin-top:18px">
+      ¿Necesitas la versión .docx oficial? Descárgala directo desde prodhab.go.cr (enlace arriba).
+      Consulta el reporte de evidencia que preparaste en <a href="reporte-forense.html" style="color:var(--teal);font-weight:700">reporte forense</a>.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <a href="./">Inicio</a>
+        <a href="herramientas.html">Herramientas</a>
+        <a href="formularios-prodhab.html">Formularios</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <p>© 2026 Asesoría Crediticia y Financiera Costa Rica · Bot legal de Andrey Rojas Matamoros</p>
+      <p class="footer-disclaimer">Asesoría legal y crediticia. La decisión final es del cliente.</p>
+    </div>
+  </footer>
+</body>
+</html>
