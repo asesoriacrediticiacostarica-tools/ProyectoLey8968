@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herramientas gratis — Conversor · Calculadora de tasa · Checklist ARCO | Costa Rica</title>
+  <meta name="description" content="Herramientas gratuitas para Costa Rica: conversor CRC↔USD (BCCR), calculadora de tasa legal Ley 9859, checklist ARCO/Derecho al Olvido y formularios oficiales Prodhab. Gratis, sin registro." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/herramientas.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Herramientas gratis — Costa Rica" />
+  <meta property="og:description" content="Conversor CRC↔USD · Calculadora de tasa legal · Checklist ARCO · Formularios Prodhab — gratis, sin registro." />
+  <meta property="og:url" content="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/herramientas.html" />
+  <meta name="theme-color" content="#0b2a4a" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:image" content="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Herramientas gratis — Costa Rica" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/" },
+      { "@type": "ListItem", "position": 2, "name": "Herramientas gratis", "item": "https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/herramientas.html" }]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">⊕</span>
+        <span>
+          <span class="brand-name">Asesoría Crediticia y Financiera</span>
+          <span class="brand-tag">Costa Rica · Herramientas gratis</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="./">Inicio</a>
+        <a href="herramientas.html" class="active">Herramientas</a>
+        <a href="diagnostico.html">Diagnóstico</a>
+        <a href="paquete-integral.html">Paquetes</a>
+        <a href="curiosidades.html">Curiosidades</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <a href="./">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Herramientas gratis</span>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-light">
+          <span class="eyebrow"><span class="dot"></span>Herramientas gratis · sin registro</span>
+          <h1>Herramientas gratis</h1>
+          <p class="lede">
+            Todo lo que la ley te da — convertido en herramientas útiles: <strong>conversor de monedas</strong>,
+            <strong>calculadora de tasa legal</strong>, <strong>checklist ARCO</strong> y los <strong>formularios oficiales de Prodhab</strong>.
+            Sin registro, sin seguimiento, sin costo.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-wa" href="https://wa.me/50663359593?text=Hola!%20Tengo%20una%20pregunta%20sobre%20mis%20herramientas%20gratis." target="_blank" rel="noopener">💬 WhatsApp</a>
+          </div>
+        </div>
+        <div class="hero-figure">
+          <figure class="hero-shot">
+            <img src="assets/hero-index.jpg" alt="Herramientas gratis — Costa Rica" width="1200" height="630" loading="eager" fetchpriority="high" fetchpriority="high" />
+            <figcaption class="hero-badge"><strong>4 herramientas</strong><br/>gratis · sin registro</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <div>
+          <h2>Conversor de monedas</h2>
+          <p class="section-sub">Tipo de cambio de referencia BCCR vía Frankfurter (público, sin clave). Solo con fines informativos — no es oferta de cambio.</p>
+        </div>
+        <span class="pill pill-green" id="rate-badge">🌐 cargando tipo de cambio…</span>
+      </header>
+      <div class="tool-grid">
+        <div class="tool-card">
+          <form class="tool-form" id="converter-form">
+            <div class="tool-field">
+              <label for="amount">Monto</label>
+              <input type="number" id="amount" min="0" step="0.01" value="20000" inputmode="decimal" />
+            </div>
+            <div class="tool-field">
+              <label for="direction">Dirección</label>
+              <select id="direction">
+                <option value="crc-usd">Colones → Dólares</option>
+                <option value="usd-crc">Dólares → Colones</option>
+              </select>
+            </div>
+            <button type="submit" class="tool-btn">Convertir</button>
+          </form>
+          <output class="tool-out" id="converter-out" for="amount"></output>
+          <p class="tool-note" id="converter-src">Fuente: Banco Central de Costa Rica (referencia). Usar con corroboración bancaria.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <div>
+          <h2>Calculadora de tasa legal</h2>
+          <p class="section-sub">Ley 9859 — tope semestral de BCCR. Si te cobran más que el tope, reclama por escrito. Los topes vigentes para el semestre 2/2026: ~36.48% colones · ~30.11% dólares.</p>
+        </div>
+        <span class="pill">⚖️ Ley 9859 · BCCR</span>
+      </header>
+      <div class="tool-grid">
+        <div class="tool-card">
+          <form class="tool-form" id="rate-form">
+            <div class="tool-field">
+              <label for="monto">Monto del préstamo (₡)</label>
+              <input type="number" id="monto" min="0" step="1000" value="100000" inputmode="numeric" />
+            </div>
+            <div class="tool-field">
+              <label for="tasa-cotizada">Tasa anual cotizada (%)</label>
+              <input type="number" id="tasa-cotizada" min="0" step="0.01" value="45" />
+            </div>
+            <div class="tool-field">
+              <label for="plazo">Plazo (meses)</label>
+              <input type="number" id="plazo" min="1" step="1" value="12" />
+            </div>
+            <button type="submit" class="tool-btn">Calcular</button>
+          </form>
+          <output class="tool-out" id="rate-out"></output>
+          <p class="tool-note">Topes semestrales de BCCR (Ley 9859). Consulta la última publicación de BCCR para el semestre vigente. No es asesoría legal — solo información.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <div>
+          <h2>Checklist ARCO / Derecho al Olvido</h2>
+          <p class="section-sub">El primer paso real antes de presentar tu solicitud a Prodhab. Marca lo que ya completaste.</p>
+        </div>
+        <span class="pill pill-gold" id="checklist-counter">0 de 6</span>
+      </header>
+      <form id="checklist-form" onsubmit="return false">
+        <ol class="check-list" id="checklist">
+          <li><button type="button" class="box" aria-pressed="false" aria-label="Marcar paso 1">✓</button><div><h4>Reporte CIC/SUGEF</h4><p>Solicita tu reporte — gratis presencialmente en 8:30–16:30 con cédula.</p></div></li>
+          <li><button type="button" class="box" aria-pressed="false" aria-label="Marcar paso 2">✓</button><div><h4>Identificar caducidad (4 años)</h4><p>Anota qué manchas tienen más de 4 años — Art. 984 C. Com.</p></div></li>
+          <li><button type="button" class="box" aria-pressed="false" aria-label="Marcar paso 3">✓</button><div><h4>Verificar datos &gt; 10 años</h4><p>Art. 6 Ley 8968: los datos &gt; 10 años deben desasociarse.</p></div></li>
+          <li><button type="button" class="box" aria-pressed="false" aria-label="Marcar paso 4">✓</button><div><h4>Verificar consentimiento</h4><p>Art. 5: si tus datos fueron recolectados sin consentimiento expreso, reclama su supresión.</p></div></li>
+          <li><button type="button" class="box" aria-pressed="false" aria-label="Marcar paso 5">✓</button><div><h4>Solicitar acceso (ARCO)</h4><p>Descarga y completa el formulario oficial de Prodhab — acceso / rectificación / supresión.</p></div></li>
+          <li><button type="button" class="box" aria-pressed="false" aria-label="Marcar paso 6">✓</button><div><h4>Denunciar en Prodhab</h4><p>Si no respondieron en 5 días hábiles, reclama con el formulario de Protección de Derechos (Art. 24).</p></div></li>
+        </ol>
+      </form>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <div>
+          <h2>Formularios oficiales de Prodhab</h2>
+          <p class="section-sub">Enlaces directos a los tres formularios de los que deberás valerte según tu caso. Los archivos .docx se descargan desde prodhab.go.cr.</p>
+        </div>
+        <span class="pill">📋 3 formularios</span>
+      </header>
+      <div class="form-links">
+        <a class="form-link" href="https://www.prodhab.go.cr/tramites%20y%20servicios/inscripcionbd/proteccionderechos/FormularioAccesoaDatos.docx" target="_blank" rel="noopener nofollow">
+          <span class="fl-main">
+            <strong>Formulario de acceso a datos</strong>
+            <small>ARCO — Art. 7 Ley 8968. Solicita qué datos tienen sobre ti. Responde en 5 días hábiles.</small>
+          </span>
+          <span class="fl-arrow">→</span>
+        </a>
+        <a class="form-link" href="https://www.prodhab.go.cr/tramites%20y%20servicios/inscripcionbd/proteccionderechos/FormularioSupresion.docx" target="_blank" rel="noopener nofollow">
+          <span class="fl-main">
+            <strong>Formulario de rectificación y/o supresión</strong>
+            <small>Art. 7 + Art. 26. Cancela o rectifica datos caducos (&gt; 4 años) o recolectados sin consentimiento.</small>
+          </span>
+          <span class="fl-arrow">→</span>
+        </a>
+        <a class="form-link" href="https://www.prodhab.go.cr/tramites%20y%20servicios/inscripcionbd/proteccionderechos/FormularioProteccionDerechos.docx" target="_blank" rel="noopener nofollow">
+          <span class="fl-main">
+            <strong>Formulario de protección de derechos (denuncia)</strong>
+            <small>Art. 24 Ley 8968. Presenta una denuncia si la entidad ignoró tu solicitud — cualquier persona con interés legítimo.</small>
+          </span>
+          <span class="fl-arrow">→</span>
+        </a>
+      </div>
+      <p class="tool-note" style="margin-top:14px">
+        Formas de presentación: presencial en Prodhab (San Pedro de Montes de Oca) o por correo a
+        <a href="mailto:denuncias@prodhab.go.cr" style="color:var(--teal);font-weight:700">denuncias@prodhab.go.cr</a>
+        (con firma digital o autenticada). Para dudas llame al 2234-0189 o escriba a info@prodhab.go.cr.
+      </p>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-h">
+      <h2 id="cta-h">¿Tienes dudas que no resolvimos?</h2>
+      <p>Una sola consulta privada — tu cédula y contexto del caso.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" href="https://wa.me/50663359593?text=Hola!%20Necesito%20ayuda%20con%20mi%20historial%20crediticio." target="_blank" rel="noopener">💬 WhatsApp +506 6335-9593</a>
+        <a class="btn btn-light" href="diagnostico.html">Ver diagnóstico →</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head"><h2>Relacionados</h2></header>
+      <div class="kb-grid">
+        <a class="kb-card related-card" href="curiosidades.html"><h3>Curiosidades</h3></a>
+        <a class="kb-card related-card" href="derecho-al-olvido.html"><h3>Derecho al Olvido</h3></a>
+        <a class="kb-card related-card" href="ley-8968.html"><h3>Ley 8968</h3></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links">
+        <a href="./">Inicio</a>
+        <a href="herramientas.html">Herramientas</a>
+        <a href="diagnostico.html">Diagnóstico</a>
+        <a href="curiosidades.html">Curiosidades</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <p>© 2026 Asesoría Crediticia y Financiera Costa Rica · Andrey Rojas Matamoros</p>
+      <p class="footer-disclaimer">Asesoría legal y crediticia — la decisión final es del cliente.</p>
+    </div>
+  </footer>
+
+  <script>
+    // ---- Conversor de monedas (Frankfurter / BCCR, con fallback) ----
+    (function () {
+      var USD_PER_CRC_FALLBACK = 0.0022152; // 1 USD = ₡451.43 (referencia 2026-12-29)
+      var rate = USD_PER_CRC_FALLBACK; // CRC → USD
+      var badge = document.getElementById("rate-badge");
+      var srcNote = document.getElementById("converter-src");
+      fetch("https://api.frankfurter.dev/v2/providers/bccr/rates?base=crc", { mode: "cors" })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          for (var i = 0; i < data.length; i++) {
+            if (data[i].quote === "USD") {
+              rate = data[i].rate;
+              var usd = 1 / rate;
+              badge.textContent = "✅ 1 USD = ₡" + usd.toFixed(2) + " (BCCR, " + data[i].date + ")";
+              srcNote.textContent = "Fuente: Banco Central de Costa Rica (referencia, " + data[i].date + ") via Frankfurter. No es oferta de cambio.";
+              return;
+            }
+          }
+          badge.textContent = "⚠️ Tasa no disponible — usando valor de respaldo";
+        })
+        .catch(function () {
+          badge.textContent = "⚠️ Tasa en línea no disponible — usando respaldo";
+          srcNote.textContent = "Respaldo: 1 USD = ₡451.43 (referencia 2026-12-29). Verifica en tu banco.";
+        });
+
+      var form = document.getElementById("converter-form");
+      var out = document.getElementById("converter-out");
+      var amount = document.getElementById("amount");
+      var dir = document.getElementById("direction");
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var n = parseFloat(amount.value);
+        if (isNaN(n) || n < 0) { out.classList.remove("show"); return; }
+        var result, label;
+        if (dir.value === "crc-usd") {
+          result = n * rate;
+          label = "₡" + n.toLocaleString("es-CR", { maximumFractionDigits: 2 }) +
+                  " = " + "$" + result.toLocaleString("es-CR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " USD";
+        } else {
+          result = n / rate;
+          label = "$" + n.toLocaleString("es-CR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) +
+                  " = ₡" + result.toLocaleString("es-CR", { maximumFractionDigits: 0 }) + "";
+        }
+        out.innerHTML = "<strong>Resultado</strong><br/>" + label;
+        out.classList.add("show");
+      });
+    })();
+
+    // ---- Calculadora de tasa legal (Ley 9859 / BCCR) ----
+    (function () {
+      var form = document.getElementById("rate-form");
+      var out = document.getElementById("rate-out");
+      // Topes semestrales H2-2026 (colones / dólares). Verificar en BCCR.
+      var CAP_COLONES = 0.3648;
+      var CAP_DOLARES = 0.3011;
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var monto = parseFloat(document.getElementById("monto").value);
+        var tasa = parseFloat(document.getElementById("tasa-cotizada").value);
+        var meses = parseFloat(document.getElementById("plazo").value);
+        if (isNaN(monto) || isNaN(tasa) || isNaN(meses) || monto <= 0 || meses < 1) { out.classList.remove("show"); return; }
+        var meses = Math.min(meses, 360);
+        var tasaL = CAP_COLONES; // colones (la cotización más común en CR)
+        var interesLegal = monto * tasaL * (meses / 12);
+        var interesCotizado = monto * (tasa / 100) * (meses / 12);
+        var diferencia = interesCotizado - interesLegal;
+        var veredicto;
+        if (tasa > tasaL * 100) {
+          veredicto = "🔴 La tasa cotizada <strong>supera el tope legal</strong> (" + (tasaL * 100).toFixed(2) + "%). Reclama por escrito.";
+        } else {
+          veredicto = "🟢 La tasa cotizada está dentro del tope legal de ~" + (tasaL * 100).toFixed(2) + "%.";
+        }
+        out.innerHTML = "<strong>Resultado</strong><br/>" +
+          "Interés al tope legal (~" + (tasaL * 100).toFixed(2) + "% al año): <strong>₡" + Math.round(interesLegal).toLocaleString("es-CR") +"</strong><br/>" +
+          "Interés cotizado (" + tasa.toFixed(2) + "%): <strong>₡" + Math.round(interesCotizado).toLocaleString("es-CR") +"</strong><br/>" +
+          "Diferencia posible: <strong>₡" + Math.round(Math.abs(diferencia)).toLocaleString("es-CR") +"</strong><br/><br/>" +
+          veredicto;
+        out.classList.add("show");
+      });
+    })();
+
+    // ---- Checklist interactivo (localStorage) ----
+    (function () {
+      var form = document.getElementById("checklist-form");
+      var boxes = form.querySelectorAll(".box");
+      var counter = document.getElementById("checklist-counter");
+      var KEY = "checklist-arco-v1";
+      function state() {
+        var done = [];
+        boxes.forEach(function (b, i) {
+          if (b.classList.contains("done")) done.push(i);
+        });
+        return done;
+      }
+      function updateCounter() {
+        counter.textContent = state().length + " de " + boxes.length + " completados";
+      }
+      function save() {
+        try { localStorage.setItem(KEY, JSON.stringify(state())); } catch (e) {}
+        updateCounter();
+      }
+      boxes.forEach(function (box) {
+        box.addEventListener("click", function () {
+          var isDone = !box.classList.contains("done");
+          box.classList.toggle("done", isDone);
+          box.setAttribute("aria-pressed", isDone ? "true" : "false");
+          save();
+        });
+      });
+      try {
+        var saved = JSON.parse(localStorage.getItem(KEY) || "[]");
+        saved.forEach(function (i) {
+          if (boxes[i]) {
+            boxes[i].classList.add("done");
+            boxes[i].setAttribute("aria-pressed", "true");
+          }
+        });
+      } catch (e) {}
+      updateCounter();
+    })();
+  </script>
+</body>
+</html>

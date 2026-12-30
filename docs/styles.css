@@ -266,3 +266,38 @@ img { max-width: 100%; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- Herramientas gratis (herramientas.html) ---------- */
+.tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; margin: 18px 0 0; }
+.tool-card, .tool-form input, .tool-form select, .tool-btn, .check-list li .box { font-family: inherit; }
+.tool-card { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 14px; }
+.tool-card h3 { font-size: 1.18rem; margin: 0; }
+.tool-card .tool-sub { color: var(--muted); font-size: 0.9rem; margin: 0; line-height: 1.5; }
+.tool-form { display: grid; gap: 12px; }
+.tool-field { display: grid; gap: 5px; }
+.tool-field label { font-size: 0.82rem; font-weight: 700; color: var(--navy); letter-spacing: 0.02em; }
+.tool-field input, .tool-field select { width: 100%; padding: 11px 13px; border: 1.5px solid var(--border); border-radius: 11px; font-size: 0.98rem; background: #fbfcfe; color: var(--ink); transition: border-color .15s, box-shadow .15s; }
+.tool-field input:focus, .tool-field select:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px rgba(14,107,138,0.15); }
+.tool-btn { background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%); color: #fff; border: none; border-radius: 12px; padding: 12px 18px; font-weight: 700; font-size: 0.96rem; cursor: pointer; transition: transform .15s, box-shadow .15s; box-shadow: 0 8px 20px rgba(11,42,74,0.25); }
+.tool-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(11,42,74,0.32); }
+.tool-out { background: #fff7e6; border: 1px solid #f3deb3; border-radius: 12px; padding: 14px 16px; font-size: 0.96rem; color: var(--gold-ink); display: none; }
+.tool-out.show { display: block; }
+.tool-out strong { color: var(--navy); }
+.tool-note { font-size: 0.8rem; color: var(--muted); line-height: 1.5; margin: 0; }
+.check-list { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
+.check-list li { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: start; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; box-shadow: var(--shadow-sm); }
+.check-list li .box { width: 40px; height: 40px; border-radius: 11px; border: 2px solid var(--teal); background: transparent; display: inline-flex; align-items: center; justify-content: center; font-size: 1.05rem; color: var(--teal); font-weight: 800; cursor: pointer; flex-shrink: 0; margin-top: 1px; transition: background .15s, color .15s, transform .12s; -webkit-tap-highlight-color: transparent; }
+.check-list li .box:hover { background: rgba(14,107,138,0.08); }
+.check-list li .box:active { transform: scale(0.94); }
+.check-list li .box.done { background: var(--teal); border-color: var(--teal); color: #fff; }
+.check-list li .box:focus-visible { outline: 3px solid rgba(240,169,42,0.55); outline-offset: 2px; }
+.check-list li h4 { font-size: 0.98rem; margin: 0 0 3px; color: var(--navy); }
+.check-list li p { margin: 0; color: #33415c; font-size: 0.88rem; line-height: 1.5; }
+.form-links { display: grid; gap: 12px; }
+.form-link { display: flex; align-items: center; justify-content: space-between; gap: 14px; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow-sm); text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s, border-color .15s; }
+.form-link:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--gold); }
+.form-link .fl-main { display: flex; flex-direction: column; gap: 5px; }
+.form-link strong { color: var(--navy); font-size: 1rem; }
+.form-link small { color: var(--muted); font-size: 0.82rem; line-height: 1.45; }
+.form-link .fl-arrow { font-size: 1.2rem; color: var(--teal); font-weight: 800; flex-shrink: 0; }
+.tool-links-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
