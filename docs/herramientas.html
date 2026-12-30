@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Herramientas gratis — Conversor · Calculadora de tasa · Checklist ARCO | Costa Rica</title>
+  <title>Herramientas gratis — Auditor de tu registro · Conversor · Calculadora · Checklist ARCO · Prodhab | Costa Rica</title>
   <meta name="description" content="Herramientas gratuitas para Costa Rica: conversor CRC↔USD (BCCR), calculadora de tasa legal Ley 9859, checklist ARCO/Derecho al Olvido y formularios oficiales Prodhab. Gratis, sin registro." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://asesoriacrediticiacostarica-tools.github.io/ProyectoLey8968/herramientas.html" />
@@ -63,7 +63,7 @@
           <span class="eyebrow"><span class="dot"></span>Herramientas gratis · sin registro</span>
           <h1>Herramientas gratis</h1>
           <p class="lede">
-            Todo lo que la ley te da — convertido en herramientas útiles: <strong>conversor de monedas</strong>,
+            Todo lo que la ley te da — convertido en herramientas útiles: <strong>auditor de tu propio registro</strong>, <strong>conversor de monedas</strong>,
             <strong>calculadora de tasa legal</strong>, <strong>checklist ARCO</strong> y los <strong>formularios oficiales de Prodhab</strong>.
             Sin registro, sin seguimiento, sin costo.
           </p>
@@ -73,8 +73,8 @@
         </div>
         <div class="hero-figure">
           <figure class="hero-shot">
-            <img src="assets/hero-index.jpg" alt="Herramientas gratis — Costa Rica" width="1200" height="630" loading="eager" fetchpriority="high" fetchpriority="high" />
-            <figcaption class="hero-badge"><strong>4 herramientas</strong><br/>gratis · sin registro</figcaption>
+            <img src="assets/hero-index.jpg" alt="Herramientas gratis — Costa Rica" width="1200" height="630" loading="eager" fetchpriority="high" />
+            <figcaption class="hero-badge"><strong>5+ herramientas</strong><br/>gratis · sin registro · self-use</figcaption>
           </figure>
         </div>
       </div>
@@ -197,6 +197,92 @@
         <a href="mailto:denuncias@prodhab.go.cr" style="color:var(--teal);font-weight:700">denuncias@prodhab.go.cr</a>
         (con firma digital o autenticada). Para dudas llame al 2234-0189 o escriba a info@prodhab.go.cr.
       </p>
+    </section>
+
+
+    <section class="section">
+      <header class="section-head">
+        <div>
+          <h2>Auditor de tu propio registro</h2>
+          <p class="section-sub">Mira qué publican de ti: la misma información pública que nosotros usamos para responder a tu pregunta. <strong>Solo para tu propio registro.</strong> Base: datos públicos de Hacienda/TSE vía gometa.org.</p>
+        </div>
+        <span class="pill pill-gold">🔏 Self-audit</span>
+      </header>
+      <div class="audit-card">
+        <h3><span class="badge-self">Solo para ti</span> Tu propio registro público</h3>
+        <div class="audit-notice">
+          <strong>¿Qué es esto?</strong> Un espejo de lo que aparece de tu nombre y cédula en fuentes públicas (padrón fiscal, fuentes TSE, registros licenciados). Te lo mostramos para que tengas documentada la evidencia antes de solicitar eliminar o rectificar tus datos. <strong>No usarlo para consultar a otras personas — Ley 8968.</strong> La consulta no se almacena en este sitio; la cédula se envía directamente a la API y el resultado solo vive en tu navegador.
+        </div>
+        <form class="tool-form audit-form" id="audit-form" novalidate>
+          <div class="tool-field">
+            <label for="audit-cedula">Tu cédula jurídica o física</label>
+            <input type="text" id="audit-cedula" inputmode="numeric" autocomplete="off" placeholder="Ej. 123456789" maxlength="12" />
+          </div>
+          <div class="consent-row">
+            <input type="checkbox" id="audit-consent" />
+            <label for="audit-consent">Confirmo que <strong>este es mi propio registro</strong>, que lo consulto solo para mí y que entiendo que la consulta no se almacena en este sitio.</label>
+          </div>
+          <button type="submit" class="audit-btn" id="audit-btn" disabled>Consultar mi propio registro →</button>
+        </form>
+        <output class="audit-out" id="audit-out"></output>
+        <p class="audit-note">
+          <strong>Privacidad:</strong> tu consulta se envía a gometa.org y de vuelta a tu navegador — no pasa por este sitio ni se guarda en ningún lugar.
+          Consulta dirigida (gometa: 20 req/IP/5 min — límite anónimo). La base puede tener al menos un día de desfase:
+          <span id="audit-date"></span>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <div>
+          <h2>Lo que publica tu registro — y qué se puede eliminar</h2>
+          <p class="section-sub">Mapa ilustrativo (no exhaustivo ni garantizado) de los registros públicos donde vive información tuya — el ejemplo de lo que la asesoría debe eliminar según Ley 8968.</p>
+        </div>
+        <span class="pill pill-coral">🎯 Objetivo</span>
+      </header>
+      <div class="datasource-table">
+        <div class="ds-row">
+          <span class="ds-ic">🏛️</span>
+          <div>
+            <h4>Padrón fiscal — Ministerio de Hacienda</h4>
+            <p>Nombre, cédula, situación tributaria, morosidad. <strong>Ley 8968</strong>: solo lo estrictamente necesario se debe conservar; la supresión procede si elegiste otro camino (ej. dados duplicados, datos caducos).</p>
+          </div>
+          <span class="ds-tag no">Vigilar / rectificar</span>
+        </div>
+        <div class="ds-row">
+          <span class="ds-ic">🗳️</span>
+          <div>
+            <h4>Padrón electoral — TSE</h4>
+            <p>Nombre, cédula, domicilio electoral. <strong>Derecho al voto</strong> — datos protegidos; <strong>no</strong> se suprimen por vencimiento.</p>
+          </div>
+          <span class="ds-tag no">Mantener / corregir</span>
+        </div>
+        <div class="ds-row">
+          <span class="ds-ic">🏦</span>
+          <div>
+            <h4>Base de datos crediticia — CIC/SUGEF</h4>
+            <p>Manchas, cuenta incobrable. <strong>Art. 984 + Art. 6 Ley 8968</strong>: cuida los límites de 4 años (manchas) y 10 años (conservación).</p>
+          </div>
+          <span class="ds-tag ampara">✨ Eliminar >4 años</span>
+        </div>
+        <div class="ds-row">
+          <span class="ds-ic">📄</span>
+          <div>
+            <h4>Base de datos privada — clientes, proveedores</h4>
+            <p><strong>Ley 8968</strong>: consentimiento + 5 días para responder + supresión de datos recolectados sin consentimiento.</p>
+          </div>
+          <span class="ds-tag ampara">✨ Solicitar supresión</span>
+        </div>
+        <div class="ds-row">
+          <span class="ds-ic">📰</span>
+          <div>
+            <h4>Prensa y medios</h4>
+            <p><strong>Casos especiales</strong> — noticias sobre morosidad, lanzamiento o pecados. Prodhab puede ordenar supresión si la información es <strong>inexacta</strong> (Art. 26 Ley 8968).</p>
+          </div>
+          <span class="ds-tag no">Reclamar si exacto</span>
+        </div>
+      </div>
     </section>
 
     <section class="cta-band" aria-labelledby="cta-h">
@@ -352,6 +438,80 @@
         });
       } catch (e) {}
       updateCounter();
+    })();
+  </script>
+
+  <script>
+    // ---- Auditor de tu propio registro (self-use) ----
+    (function () {
+      var form = document.getElementById("audit-form");
+      var cedulaInput = document.getElementById("audit-cedula");
+      var consent = document.getElementById("audit-consent");
+      var btn = document.getElementById("audit-btn");
+      var out = document.getElementById("audit-out");
+      var dateSpan = document.getElementById("audit-date");
+
+      function syncBtn() {
+        btn.disabled = !consent.checked || cedulaInput.value.trim().length < 4;
+      }
+      consent.addEventListener("change", syncBtn);
+      cedulaInput.addEventListener("input", syncBtn);
+      syncBtn();
+
+      // límite anti-abuso en cliente: 1 consulta por 30s
+      var last = 0;
+      var MIN_INTERVAL = 30000;
+
+      function pretty(obj) {
+        return JSON.stringify(obj, null, 2)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+          .replace(/"([^"]+)":/g, '"<span class="key">$1</span>":')
+          .replace(/: "((?:[^"\\]|\\.)*)"/g, ': "<span class="val">$1</span>"');
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var q = cedulaInput.value.trim().replace(/[^0-9]/g, "");
+        if (q.length < 4) { alert("Ingresa tu cédula completa."); return; }
+        var now = Date.now();
+        if (now - last < MIN_INTERVAL && last !== 0) {
+          alert("Espera 30 segundos antes de hacer otra consulta (límite gometa: 20 req/5 min).");
+          return;
+        }
+        last = now;
+        btn.disabled = true;
+        btn.textContent = "Consultando…";
+        out.className = "audit-out show";
+        out.textContent = "Consultando API…";
+
+        fetch("https://apis.gometa.org/cedulas/" + encodeURIComponent(q), { mode: "cors" })
+          .then(function (r) {
+            if (!r.ok) { throw new Error("HTTP " + r.status); }
+            return r.json();
+          })
+          .then(function (data) {
+            if (!data || data.resultcount === 0 || !data.results || data.results.length === 0) {
+              out.innerHTML = '<div class="audit-err">Sin resultados para esta cédula en la base de Hacienda/TSE (base: ' + (data && data.database_date ? data.database_date : "desconocida") + '). Eso puede ser normal — prueba con la cédula exacta y actualizada.</div>';
+              out.classList.add("show");
+            } else {
+              out.innerHTML = "<strong>Resultado</strong> · base " + (data.database_date || "desconocida") + " · " + data.resultcount + " registro(s)<br/><br/>" +
+                "<pre style='margin:0;padding:0;white-space:pre-wrap;'>" + pretty(data) + "</pre>";
+              out.classList.add("show");
+              if (dateSpan) dateSpan.textContent = "Base mostrada: " + (data.database_date || "?");
+            }
+          })
+          .catch(function (err) {
+            var msg = (String(err && err.message).includes("fetch") || String(err).includes("Load failed"))
+              ? "La API directa no es accesible desde tu navegador (CORS o red). En su lugar: <a href=\"https://apis.gometa.org/cedulas/\" target=\"_blank\" rel=\"noopener\" style=\"color:#5ac8e5\">consulta gometa.org directamente</a>."
+              : "Error del servicio: " + (err && err.message ? err.message : String(err));
+            out.innerHTML = '<div class="audit-err">' + msg + "</div>";
+            out.classList.add("show");
+          })
+          .finally(function () {
+            btn.textContent = "Consultar mi propio registro →";
+            syncBtn();
+          });
+      });
     })();
   </script>
 </body>
