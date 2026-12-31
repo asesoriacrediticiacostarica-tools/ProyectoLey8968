@@ -65,8 +65,7 @@
           <span class="eyebrow"><span class="dot"></span>Herramientas gratis · sin registro</span>
           <h1>Herramientas gratis</h1>
           <p class="lede">
-            Todo lo que la ley te da — convertido en herramientas útiles: <strong>auditor de tu propio registro</strong>, <strong>conversor de monedas</strong>,
-            <strong>calculadora de tasa legal</strong>, <strong>checklist ARCO</strong> y los <strong>formularios Prodhab en PDF imprimible</strong> y un <strong>reporte forense digital</strong>.
+            Todo lo que la ley te da — convertido en herramientas útiles: <strong>auditor de tu propio registro</strong>, <strong>conversor de monedas</strong>, <strong>calculadora de tasa legal</strong>, <strong>checklist ARCO</strong>, <strong>calculadoras de plazos</strong> (Derecho al Olvido + 5 días hábiles), <strong>recursos públicos</strong> y los <strong>formularios Prodhab en PDF imprimible</strong> con su <strong>reporte forense digital</strong>.
             Sin registro, sin seguimiento, sin costo.
           </p>
           <div class="hero-ctas">
@@ -76,7 +75,7 @@
         <div class="hero-figure">
           <figure class="hero-shot">
             <img src="assets/hero-index.jpg" alt="Herramientas gratis — Costa Rica" width="1200" height="630" loading="eager" fetchpriority="high" />
-            <figcaption class="hero-badge"><strong>7+ herramientas</strong><br/>gratis · sin registro · self-use</figcaption>
+            <figcaption class="hero-badge"><strong>9+ herramientas</strong><br/>gratis · sin registro · self-use</figcaption>
           </figure>
         </div>
       </div>
@@ -161,6 +160,74 @@
           <li><button type="button" class="box" aria-pressed="false" aria-label="Marcar paso 6">✓</button><div><h4>Denunciar en Prodhab</h4><p>Si no respondieron en 5 días hábiles, reclama con el formulario de Protección de Derechos (Art. 24).</p></div></li>
         </ol>
       </form>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <div>
+          <h2>Calculadoras de plazos — estimaciones</h2>
+          <p class="section-sub">Estimadores orientadores (no asesoría legal): ¿ya pasaron 4 años con tu manchada? ¿cuántos días hábiles te da el plazo ARCO?</p>
+        </div>
+        <span class="pill pill-gold">⏱️ Art. 984 + Art. 7</span>
+      </header>
+      <div class="tool-grid">
+        <div class="tool-card">
+          <h3>🗓️ Derecho al Olvido — 4 años</h3>
+          <form class="tool-form" id="dt4y-form">
+            <div class="tool-field">
+              <label for="dt4y-fecha">Fecha de la manchada / última anualidad</label>
+              <input type="date" id="dt4y-fecha" />
+            </div>
+            <button type="submit" class="tool-btn">Calcular</button>
+          </form>
+          <output class="tool-out" id="dt4y-out"></output>
+          <p class="tool-note">Art. 984 C. Com. — manchas crediticias caducan a los 4 años (Voto 2005-8895). Estimación orientadora — confirma con su reporte CIC/SUGEF y con Prodhab.</p>
+        </div>
+        <div class="tool-card">
+          <h3>⏳ 5 días hábiles — ARCO</h3>
+          <form class="tool-form" id="bd-form">
+            <div class="tool-field">
+              <label for="bd-fecha">Fecha en que recibieron tu solicitud ARCO</label>
+              <input type="date" id="bd-fecha" />
+            </div>
+            <button type="submit" class="tool-btn">Calcular</button>
+          </form>
+          <output class="tool-out" id="bd-out"></output>
+          <p class="tool-note">Art. 7 Ley 8968 — la entidad debe responder en 5 días hábiles (contando desde el día siguiente). Estimación — no descuenta festivos reales; verifica con Prodhab.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <header class="section-head">
+        <div>
+          <h2>Recursos libres — lectura y verificación</h2>
+          <p class="section-sub">Portales públicos y gratuitos para leer, verificar y documentar tus derechos. Sin registro, sin conexión a terceros.</p>
+        </div>
+        <span class="pill">🔗 Fuentes públicas</span>
+      </header>
+      <div class="tool-grid">
+        <div class="tool-card">
+          <h4 style="margin:0 0 6px;color:var(--navy)">📖 SINALEVI — Ley 8968 y jurisprudencia</h4>
+          <p class="tool-sub">Texto oficial de la ley, el reglamento y los fallos de la Sala (SCIJ / SINALEVI).</p>
+          <a class="btn btn-ghost" href="https://sinalevi.go.cr/Escritorio" target="_blank" rel="noopener">Abrir SINALEVI →</a>
+        </div>
+        <div class="tool-card">
+          <h4 style="margin:0 0 6px;color:var(--navy)">🌐 Wayback Machine — archivos históricos</h4>
+          <p class="tool-sub">Capturas de sitios públicos: ¿apareces en páginas antiguas que ya fueron eliminadas?</p>
+          <a class="btn btn-ghost" href="https://web.archive.org/" target="_blank" rel="noopener">Abrir Wayback →</a>
+        </div>
+        <div class="tool-card">
+          <h4 style="margin:0 0 6px;color:var(--navy)">📊 Datos abiertos del gobierno</h4>
+          <p class="tool-sub">Poder Judicial, Asamblea, INEC, Contraloría y cientos de instituciones más, descargables gratis.</p>
+          <a class="btn btn-ghost" href="https://publico.cr/informacion/datos-abiertos" target="_blank" rel="noopener">Abrir datos abiertos →</a>
+        </div>
+        <div class="tool-card">
+          <h4 style="margin:0 0 6px;color:var(--navy)">🤖 Prodhab — Asistente virtual</h4>
+          <p class="tool-sub">Asistente oficial 24/7 de Prodhab — chat guiado para dudas sobre denuncias y trámites.</p>
+          <a class="btn btn-ghost" href="https://prodhab.go.cr/" target="_blank" rel="noopener">Abrir Prodhab →</a>
+        </div>
+      </div>
     </section>
 
     <section class="section">
@@ -557,6 +624,91 @@
             syncBtn();
           });
       });
+    })();
+  </script>
+
+  <script>
+    // ---- Calculadoras de plazos (estimadores orientadores) ----
+    (function () {
+      function fmtDate(d) {
+        return d.toLocaleDateString("es-CR", { day: "2-digit", month: "long", year: "numeric" });
+      }
+      function getToday() { var d = new Date(); d.setHours(0, 0, 0, 0); return d; }
+
+      // ---- Calc A: Derecho al Olvido (4 años, Art. 984 C. Com.) ----
+      var dt4yForm = document.getElementById("dt4y-form");
+      var dt4yFecha = document.getElementById("dt4y-fecha");
+      var dt4yOut = document.getElementById("dt4y-out");
+      if (dt4yForm) {
+        dt4yForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var out = dt4yOut;
+          if (!dt4yFecha.value) {
+            out.className = "tool-out show";
+            out.innerHTML = "Elige la fecha de la manchada primero.";
+            return;
+          }
+          var fecha = new Date(dt4yFecha.value + "T00:00:00");
+          if (isNaN(fecha.getTime())) {
+            out.className = "tool-out show";
+            out.innerHTML = "Fecha inválida — intenta de nuevo.";
+            return;
+          }
+          var target = new Date(fecha);
+          target.setFullYear(target.getFullYear() + 4);
+          var today = getToday();
+          var diffDays = Math.round((target - today) / 86400000);
+          var html;
+          if (diffDays <= 0) {
+            html = "<strong>✅ Ya caducan (pasaron 4 años).</strong><br/>Desde <strong>" + fmtDate(fecha) + "</strong> → <strong>" + fmtDate(target) + "</strong> ya llevan 4 años de plazo legal.<br/><br/>Lo que puedes hacer: solicitar rectificación o supresión del dato (Art. 984 C. Com.; Art. 7 Ley 8968). Confirma con tu reporte CIC/SUGEF.";
+          } else if (diffDays > 0) {
+            var meses = Math.round(diffDays / 30.4);
+            html = "<strong>⏳ Faltan " + diffDays.toLocaleString("es-CR") + " días</strong> (~" + meses + " meses) para que llegue a 4 años.<br/>Plazo estimado: <strong>" + fmtDate(target) + "</strong>.<br/><br/>Esto es solo un estimador — confirma el plazo exacto con tu reporte CIC/SUGEF y con Prodhab.";
+          } else {
+            html = "-";
+          }
+          out.innerHTML = html;
+          out.classList.add("show");
+        });
+      }
+
+      // ---- Calc B: 5 días hábiles ARCO (Art. 7 Ley 8968) ----
+      var bdForm = document.getElementById("bd-form");
+      var bdFecha = document.getElementById("bd-fecha");
+      var bdOut = document.getElementById("bd-out");
+      function addBusinessDays(startDate, n) {
+        var d = new Date(startDate);
+        var count = 0;
+        while (count < n) {
+          d.setDate(d.getDate() + 1);
+          var dow = d.getDay();
+          if (dow !== 0 && dow !== 6) count++; // solo lunes–viernes
+        }
+        return d;
+      }
+      if (bdForm) {
+        bdForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!bdFecha.value) {
+            bdOut.className = "tool-out show";
+            bdOut.innerHTML = "Elige la fecha de recepción primero.";
+            return;
+          }
+          var fecha = new Date(bdFecha.value + "T00:00:00");
+          if (isNaN(fecha.getTime())) {
+            bdOut.className = "tool-out show";
+            bdOut.innerHTML = "Fecha inválida — intenta de nuevo.";
+            return;
+          }
+          var deadline = addBusinessDays(fecha, 5);
+          var daysCal = Math.round((deadline - fecha) / 86400000);
+          var html = "<strong>📌 Plazo estimado:</strong> cumple el <strong>" + fmtDate(deadline) + "</strong>.<br/>" +
+                     "Contando desde el día siguiente a la recepción (" + fmtDate(fecha) + "), son <strong>5 días hábiles</strong> (" + daysCal + " días calendario).<br/><br/>" +
+                     "Si no respondieron a tiempo → denuncia ante Prodhab (Art. 24 Ley 8968) — puedes presentarla con el formulario de protección de derechos.";
+          bdOut.innerHTML = html;
+          bdOut.classList.add("show");
+        });
+      }
     })();
   </script>
 </body>
